@@ -1,0 +1,1960 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="باغ تورنگ — متعلق به آرش و جواد بارانی. راهنمای نگهداری انار، ماشین‌حساب کود و سم، تقویم مراقبتی، شناسایی آفات و تماس مستقیم">
+  <meta name="theme-color" content="#9b1b30" id="metaThemeColor">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="باغ تورنگ">
+  <title>باغ تورنگ | باغ تخصصی انار — آرش و جواد بارانی</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("toorang-theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="view-focus" data-active-section="home">
+  <!-- Top utility bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__owners">مالکان: <strong>آرش بارانی</strong> و <strong>جواد بارانی</strong></p>
+      <div class="topbar__phones">
+        <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+        <span class="topbar__sep">|</span>
+        <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" data-nav-section="home">
+        <span class="logo__icon" aria-hidden="true">◆</span>
+        <span class="logo__text">باغ تورنگ</span>
+      </a>
+
+      <div class="header-search" id="headerSearch">
+        <label class="visually-hidden" for="siteSearch">جستجو در سایت</label>
+        <input type="search" id="siteSearch" placeholder="جستجو: کود، سم، آفت، آبیاری..." autocomplete="off" aria-controls="searchResults">
+        <div class="search-results" id="searchResults" hidden role="listbox"></div>
+      </div>
+
+      <div class="view-toggle" role="group" aria-label="حالت نمایش صفحه">
+        <button type="button" class="view-toggle__btn is-active" id="viewFocusBtn" title="فقط بخش انتخاب‌شده">بخش‌ها</button>
+        <button type="button" class="view-toggle__btn" id="viewAllBtn" title="نمایش همه محتوا پشت‌سرهم">همه</button>
+      </div>
+
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="تغییر حالت روشن/تاریک" title="حالت تاریک / روشن">
+        <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">☾</span>
+        <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀</span>
+      </button>
+
+      <button class="nav-toggle" id="navToggle" aria-label="منوی اصلی" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="ناوبری اصلی">
+        <div class="nav-mobile-search">
+          <input type="search" id="siteSearchMobile" placeholder="جستجو در سایت..." autocomplete="off">
+        </div>
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link" data-nav-section="home">خانه</a></li>
+          <li><a href="#about" class="nav__link" data-nav-section="about">درباره</a></li>
+          <li><a href="#owners" class="nav__link" data-nav-section="owners">مالکان</a></li>
+          <li><a href="#care" class="nav__link" data-nav-section="care">نگهداری</a></li>
+          <li><a href="pesticides.html" class="nav__link">سم‌ها</a></li>
+          <li><a href="#products" class="nav__link" data-nav-section="products">کودها</a></li>
+          <li><a href="#tools" class="nav__link" data-nav-section="tools">ماشین‌حساب</a></li>
+          <li><a href="#calendar" class="nav__link" data-nav-section="calendar">تقویم</a></li>
+          <li><a href="shop.html" class="nav__link">فروشگاه</a></li>
+          <li><a href="#pests" class="nav__link" data-nav-section="pests">آفات</a></li>
+          <li><a href="#gallery" class="nav__link" data-nav-section="gallery">گالری</a></li>
+          <li><a href="#contact" class="nav__link nav__link--cta" data-nav-section="contact">تماس</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Professional side menu -->
+  <aside class="side-menu" id="sideMenu" aria-label="فهرست بخش‌های سایت">
+    <div class="side-menu__head">
+      <strong>فهرست بخش‌ها</strong>
+      <p>با یک کلیک به بخش موردنظر بروید</p>
+    </div>
+    <nav class="side-menu__nav">
+      <a href="#home" class="side-menu__link is-active" data-nav-section="home"><span class="side-menu__num">۰۱</span>صفحه اصلی</a>
+      <a href="#about" class="side-menu__link" data-nav-section="about"><span class="side-menu__num">۰۲</span>درباره باغ</a>
+      <a href="#owners" class="side-menu__link" data-nav-section="owners"><span class="side-menu__num">۰۳</span>مالکان باغ</a>
+      <a href="#care" class="side-menu__link" data-nav-section="care"><span class="side-menu__num">۰۴</span>راهنمای نگهداری</a>
+      <a href="pesticides.html" class="side-menu__link"><span class="side-menu__num">۰۵</span>سم‌ها</a>
+      <a href="#products" class="side-menu__link" data-nav-section="products"><span class="side-menu__num">۰۶</span>کودها و مواد</a>
+      <a href="#tools" class="side-menu__link" data-nav-section="tools"><span class="side-menu__num">۰۷</span>ماشین‌حساب</a>
+      <a href="#calendar" class="side-menu__link" data-nav-section="calendar"><span class="side-menu__num">۰۸</span>تقویم مراقبتی</a>
+      <a href="shop.html" class="side-menu__link"><span class="side-menu__num">۰۹</span>فروشگاه</a>
+      <a href="#growth" class="side-menu__link" data-nav-section="growth"><span class="side-menu__num">۱۰</span>مراحل رشد درخت</a>
+      <a href="#people" class="side-menu__link" data-nav-section="people"><span class="side-menu__num">۱۱</span>افراد موفق</a>
+      <a href="#pests" class="side-menu__link" data-nav-section="pests"><span class="side-menu__num">۱۲</span>آفات و بیماری‌ها</a>
+      <a href="#harvest" class="side-menu__link" data-nav-section="harvest"><span class="side-menu__num">۱۳</span>برداشت و انبار</a>
+      <a href="#organic" class="side-menu__link" data-nav-section="organic"><span class="side-menu__num">۱۴</span>ارگانیک / شیمیایی</a>
+      <a href="#faq" class="side-menu__link" data-nav-section="faq"><span class="side-menu__num">۱۵</span>سؤالات متداول</a>
+      <a href="#gallery" class="side-menu__link" data-nav-section="gallery"><span class="side-menu__num">۱۶</span>گالری</a>
+      <a href="#contact" class="side-menu__link" data-nav-section="contact"><span class="side-menu__num">۱۷</span>تماس و نقشه</a>
+    </nav>
+    <div class="side-menu__foot">
+      <button type="button" class="btn btn--primary btn--sm btn--full" id="sideViewAllBtn">نمایش همه بخش‌ها</button>
+    </div>
+  </aside>
+
+  <button type="button" class="side-menu-fab" id="sideMenuFab" aria-label="باز کردن فهرست بخش‌ها" aria-controls="sideMenu" aria-expanded="false">
+    فهرست
+  </button>
+  <div class="side-menu-overlay" id="sideMenuOverlay" hidden></div>
+
+  <div class="site-shell">
+  <!-- Shown in focus mode when a content section is open -->
+  <div class="section-focus-bar" id="sectionFocusBar" hidden>
+    <div class="container section-focus-bar__inner">
+      <span class="section-focus-bar__title" id="sectionFocusTitle">بخش</span>
+      <div class="section-focus-bar__actions">
+        <button type="button" class="btn btn--sm btn--ghost" id="focusHomeBtn" data-nav-section="home">فهرست بخش‌ها</button>
+        <button type="button" class="btn btn--sm btn--primary" id="focusAllBtn">نمایش همه</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home" data-section-panel="home">
+      <div class="hero__bg">
+        <img src="images/garden-orchard.jpg" alt="ردیف درختان انار باغ تورنگ — عکس واقعی از باغ" class="hero__image" width="1920" height="1080">
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow">باغ تخصصی انار</p>
+        <h1 class="hero__title">باغ تورنگ</h1>
+        <p class="hero__subtitle">
+          جایی که درختان انار با عشق و دانش پرورش می‌یابند.
+          از خاک تا میوه، همراه شما در مسیر نگهداری اصولی و حرفه‌ای انار.
+        </p>
+        <div class="hero__actions">
+          <a href="#care" class="btn btn--primary" data-nav-section="care">راهنمای نگهداری</a>
+          <a href="shop.html" class="btn btn--outline">فروشگاه</a>
+          <a href="#contact" class="btn btn--outline" data-nav-section="contact">تماس و نقشه باغ</a>
+        </div>
+      </div>
+      <a href="#directory" class="hero__scroll" aria-label="رفتن به فهرست بخش‌ها" data-nav-section="home">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Section directory — keeps homepage clean; full content stays on page -->
+    <section class="section directory" id="directory" data-section-panel="home">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">فهرست مطالب</span>
+          <h2 class="section__title">انتخاب بخش موردنظر</h2>
+          <p class="section__desc">
+            برای کوتاه‌تر شدن صفحهٔ اول، هر بخش را از اینجا یا از منوی کناری باز کنید.
+            هیچ محتوایی حذف نشده — فقط منظم‌تر در دسترس است.
+          </p>
+        </div>
+        <div class="directory-grid" id="directoryGrid">
+          <button type="button" class="directory-card" data-nav-section="about">
+            <span class="directory-card__icon">🌿</span>
+            <strong>درباره باغ</strong>
+            <span>آشنایی با باغ تورنگ و رویکرد پرورش انار</span>
+          </button>
+          <button type="button" class="directory-card" data-nav-section="owners">
+            <span class="directory-card__icon">👥</span>
+            <strong>مالکان باغ</strong>
+            <span>آرش و جواد بارانی — تماس مستقیم</span>
+          </button>
+          <button type="button" class="directory-card" data-nav-section="care">
+            <span class="directory-card__icon">📖</span>
+            <strong>راهنمای نگهداری</strong>
+            <span>آبیاری، کود، هرس، سم و مراقبت فصلی</span>
+          </button>
+          <a href="pesticides.html" class="directory-card directory-card--link">
+            <span class="directory-card__icon">🧪</span>
+            <strong>سم‌ها</strong>
+            <span>حشره‌کش، قارچ‌کش، کنه‌کش و ارگانیک</span>
+          </a>
+          <button type="button" class="directory-card" data-nav-section="products">
+            <span class="directory-card__icon">🌿</span>
+            <strong>کودها و مواد</strong>
+            <span>کود و ریزمغذی‌های رایج انار</span>
+          </button>
+          <button type="button" class="directory-card" data-nav-section="tools">
+            <span class="directory-card__icon">🧮</span>
+            <strong>ماشین‌حساب</strong>
+            <span>محاسبه تقریبی مقدار کود و سم</span>
+          </button>
+          <button type="button" class="directory-card" data-nav-section="calendar">
+            <span class="directory-card__icon">📅</span>
+            <strong>تقویم مراقبتی</strong>
+            <span>برنامه ماهانه + چاپ PDF</span>
+          </button>
+          <a href="shop.html" class="directory-card directory-card--link">
+            <span class="directory-card__icon">🛒</span>
+            <strong>فروشگاه</strong>
+            <span>نهال انار، انجیر، گل ساعتی و بیشتر</span>
+          </a>
+          <button type="button" class="directory-card" data-nav-section="growth">
+            <span class="directory-card__icon">🌱</span>
+            <strong>مراحل رشد درخت</strong>
+            <span>از نهال تا درخت بارده</span>
+          </button>
+          <button type="button" class="directory-card" data-nav-section="people">
+            <span class="directory-card__icon">⭐</span>
+            <strong>افراد موفق</strong>
+            <span>الگوهای الهام‌بخش حوزه انار</span>
+          </button>
+          <button type="button" class="directory-card" data-nav-section="pests">
+            <span class="directory-card__icon">🔍</span>
+            <strong>آفات و بیماری‌ها</strong>
+            <span>شناسایی سریع با راهکار عملی</span>
+          </button>
+          <button type="button" class="directory-card" data-nav-section="harvest">
+            <span class="directory-card__icon">🍎</span>
+            <strong>برداشت و انبار</strong>
+            <span>زمان برداشت و نگهداری میوه</span>
+          </button>
+          <button type="button" class="directory-card" data-nav-section="organic">
+            <span class="directory-card__icon">🍃</span>
+            <strong>ارگانیک / شیمیایی</strong>
+            <span>مقایسه روش‌های مدیریت باغ</span>
+          </button>
+          <button type="button" class="directory-card" data-nav-section="faq">
+            <span class="directory-card__icon">❓</span>
+            <strong>سؤالات متداول</strong>
+            <span>پاسخ به رایج‌ترین پرسش‌ها</span>
+          </button>
+          <button type="button" class="directory-card" data-nav-section="gallery">
+            <span class="directory-card__icon">🖼️</span>
+            <strong>گالری</strong>
+            <span>تصاویر باغ، میوه و مراقبت</span>
+          </button>
+          <button type="button" class="directory-card directory-card--accent" data-nav-section="contact">
+            <span class="directory-card__icon">📍</span>
+            <strong>تماس و نقشه</strong>
+            <span>شماره‌ها، فرم و موقعیت باغ</span>
+          </button>
+        </div>
+        <div class="directory-actions">
+          <button type="button" class="btn btn--primary" id="directoryViewAllBtn">نمایش همه بخش‌ها پشت‌سرهم</button>
+          <p class="directory-hint">یا از منوی کناری (دسکتاپ) / دکمه «فهرست» (موبایل) استفاده کنید.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about" data-section-panel="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">آشنایی</span>
+          <h2 class="section__title">درباره باغ تورنگ</h2>
+          <p class="section__desc">داستان باغی که ریشه در عشق به زمین و میوهٔ سرخ انار دارد</p>
+        </div>
+        <div class="about__grid">
+          <div class="about__media">
+            <img src="images/garden-orchard.jpg" alt="ردیف درختان انار در باغ تورنگ" class="about__img about__img--main" width="1200" height="675" loading="lazy">
+            <img src="images/garden-flowers.jpg" alt="شکوفه‌های قرمز انار در باغ تورنگ" class="about__img about__img--accent" width="800" height="600" loading="lazy">
+          </div>
+          <div class="about__text">
+            <h3>باغ تخصصی درختان انار</h3>
+            <p>
+              <strong>باغ تورنگ</strong> مجموعه‌ای تخصصی در پرورش و نگهداری درختان انار است؛
+              جایی که تجربهٔ سنتی باغداری ایرانی با دانش روز کشاورزی در هم آمیخته تا درختانی سالم،
+              پربار و پایدار شکل بگیرد.
+            </p>
+            <p>
+              تمرکز اصلی ما بر درخت انار است: از انتخاب رقم و آماده‌سازی خاک گرفته تا آبیاری،
+              کوددهی، هرس، کنترل آفات و برداشت. هدفمان این است که باغداران تازه‌کار و حرفه‌ای
+              بتوانند با راهنمایی‌های عملی و قابل‌اجرا، درختان خود را در بهترین وضعیت نگه دارند.
+            </p>
+            <ul class="about__features">
+              <li>
+                <span class="feature-icon">🌿</span>
+                <div>
+                  <strong>پرورش اصولی</strong>
+                  <span>رعایت چرخهٔ طبیعی رشد انار در چهار فصل</span>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon">📖</span>
+                <div>
+                  <strong>آموزش کاربردی</strong>
+                  <span>راهنماهای دقیق با زمان‌بندی ماهانه و فصلی</span>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon">🍃</span>
+                <div>
+                  <strong>رویکرد طبیعت‌محور</strong>
+                  <span>ترکیب روش‌های ارگانیک و مدیریت تلفیقی آفات</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Owners / Trust -->
+    <section class="section owners" id="owners" data-section-panel="owners">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">اعتماد و اصالت</span>
+          <h2 class="section__title">درباره مالکان و باغ تورنگ</h2>
+          <p class="section__desc">آشنایی با کسانی که باغ را با دانش و مسئولیت اداره می‌کنند</p>
+        </div>
+        <div class="owners__grid">
+          <div class="owners__story">
+            <h3>باغ تورنگ؛ تجربهٔ واقعی روی زمین</h3>
+            <p>
+              باغ تورنگ با مدیریت <strong>آرش بارانی</strong> و <strong>جواد بارانی</strong> اداره می‌شود؛
+              دو باغدار که تمرکزشان روی پرورش اصولی درخت انار، سلامت خاک و انتقال دانش کاربردی به دیگر باغداران است.
+            </p>
+            <p>
+              هدف ما این است که تجربهٔ میدانی را با راهنماهای شفاف، ابزارهای عملی (مثل ماشین‌حساب کود)
+              و تقویم مراقبتی ترکیب کنیم تا هر باغدار — تازه‌کار یا حرفه‌ای — مسیر روشنی برای نگهداری انار داشته باشد.
+            </p>
+            <ul class="owners__highlights">
+              <li>پاسخگویی مستقیم از طریق تماس تلفنی</li>
+              <li>راهنمای نگهداری بر اساس شرایط واقعی باغ</li>
+              <li>شفافیت در زمان‌بندی کود، سم و مراقبت فصلی</li>
+            </ul>
+          </div>
+          <div class="owners__cards">
+            <article class="owner-card">
+              <div class="owner-card__avatar" aria-hidden="true">آ</div>
+              <h3>آرش بارانی</h3>
+              <p class="owner-card__role">مالک و مدیر باغ تورنگ</p>
+              <a class="owner-card__phone" href="tel:+989373595307" dir="ltr">۰۹۳۷ ۳۵۹ ۵۳۰۷</a>
+              <a class="btn btn--primary btn--sm" href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام</a>
+            </article>
+            <article class="owner-card">
+              <div class="owner-card__avatar owner-card__avatar--alt" aria-hidden="true">ج</div>
+              <h3>جواد بارانی</h3>
+              <p class="owner-card__role">مالک و هم‌بنیان‌گذار باغ</p>
+              <a class="owner-card__phone" href="tel:+989364244010" dir="ltr">۰۹۳۶ ۴۲۴ ۴۰۱۰</a>
+              <a class="btn btn--primary btn--sm" href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Care Guide -->
+    <section class="section care" id="care" data-section-panel="care">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">راهنمای جامع</span>
+          <h2 class="section__title">راهنمای نگهداری درخت انار</h2>
+          <p class="section__desc">
+            اطلاعات عملی و زمان‌بندی‌شده برای آبیاری، کوددهی، هرس، سمپاشی و مراقبت‌های فصلی
+          </p>
+        </div>
+
+        <!-- Care intro image -->
+        <div class="care__intro">
+          <img src="images/garden-pruning.jpg" alt="آماده‌سازی و هرس در باغ تورنگ" width="1000" height="750" loading="lazy">
+          <div class="care__intro-card">
+            <h3>چرا نگهداری منظم مهم است؟</h3>
+            <p>
+              درخت انار مقاوم است، اما برای میوهٔ درشت، پوست سالم و عملکرد پایدار،
+              به برنامهٔ سالانهٔ آبیاری، تغذیه، هرس و پیشگیری از آفات نیاز دارد.
+              این راهنما بر اساس تقویم شمسی و شرایط رایج باغ‌های ایران تنظیم شده است.
+            </p>
+          </div>
+        </div>
+
+        <!-- Care tabs -->
+        <div class="care-tabs" role="tablist" aria-label="موضوعات راهنمای نگهداری">
+          <button class="care-tab is-active" role="tab" aria-selected="true" data-tab="water">آبیاری</button>
+          <button class="care-tab" role="tab" aria-selected="false" data-tab="fertilizer">کوددهی</button>
+          <button class="care-tab" role="tab" aria-selected="false" data-tab="prune">هرس</button>
+          <button class="care-tab" role="tab" aria-selected="false" data-tab="pest">سمپاشی و آفات</button>
+          <button class="care-tab" role="tab" aria-selected="false" data-tab="seasonal">مراقبت فصلی</button>
+        </div>
+
+        <!-- Watering -->
+        <div class="care-panel is-active" id="panel-water" role="tabpanel">
+          <div class="care-panel__grid">
+            <div class="care-panel__content">
+              <h3>زمان و نحوه آبیاری درخت انار</h3>
+              <p class="lead">
+                انار نسبت به خشکی نسبتاً مقاوم است، اما تنش آبی در زمان گل‌دهی و تشکیل میوه
+                باعث ریزش گل، ترک‌خوردگی میوه و کاهش کیفیت می‌شود. اصل کلیدی: <strong>آبیاری عمیق و منظم</strong>، نه سطحی و مکرر.
+              </p>
+
+              <div class="info-cards">
+                <article class="info-card">
+                  <h4>بهار (فروردین تا خرداد)</h4>
+                  <ul>
+                    <li>با شروع رشد برگ‌ها، آبیاری را آغاز کنید.</li>
+                    <li>هر <strong>۱۰ تا ۱۴ روز</strong> یک‌بار، بسته به بافت خاک و بارندگی.</li>
+                    <li>خاک باید تا عمق ریشه (حدود ۶۰–۸۰ سانتی‌متر) مرطوب شود.</li>
+                  </ul>
+                </article>
+                <article class="info-card">
+                  <h4>تابستان (تیر تا شهریور)</h4>
+                  <ul>
+                    <li>حساس‌ترین دوره: رشد و رنگ‌گیری میوه.</li>
+                    <li>هر <strong>۷ تا ۱۰ روز</strong> آبیاری عمیق (در خاک‌های سبک حتی ۶–۷ روز).</li>
+                    <li>از خشکی ناگهانی و سپس آبیاری سنگین پرهیز کنید؛ عامل اصلی ترک میوه است.</li>
+                    <li>بهترین زمان: <strong>صبح زود یا عصر</strong>.</li>
+                  </ul>
+                </article>
+                <article class="info-card">
+                  <h4>پاییز (مهر تا آذر)</h4>
+                  <ul>
+                    <li>پس از برداشت، آبیاری را به‌تدریج کاهش دهید.</li>
+                    <li>هر <strong>۱۴ تا ۲۰ روز</strong> در صورت خشک بودن خاک.</li>
+                    <li>یک آبیاری سبک قبل از خواب زمستانی به ذخیرهٔ رطوبت کمک می‌کند.</li>
+                  </ul>
+                </article>
+                <article class="info-card">
+                  <h4>زمستان (دی تا اسفند)</h4>
+                  <ul>
+                    <li>در خواب زمستانی، آبیاری بسیار کم یا متوقف است.</li>
+                    <li>فقط در زمستان‌های خشک و بدون باران، هر ماه یک‌بار در صورت نیاز.</li>
+                    <li>از غرقاب کردن طوقه درخت خودداری کنید.</li>
+                  </ul>
+                </article>
+              </div>
+
+              <div class="tip-box">
+                <strong>نکته عملی:</strong>
+                روش‌های قطره‌ای یا جویچه‌ای عمیق بهترین نتیجه را می‌دهند.
+                مالچ (پوشش آلی مثل کاه یا برگ خشک) دور طوقه رطوبت را حفظ و علف‌هرز را کم می‌کند — با فاصله از تنه.
+              </div>
+            </div>
+            <figure class="care-panel__figure">
+              <img src="images/garden-field.jpg" alt="زمین آماده‌شده و کشت در باغ تورنگ" width="800" height="600" loading="lazy">
+              <figcaption>آبیاری منظم و عمیق، پایهٔ سلامت ریشه و میوه است</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Fertilizer -->
+        <div class="care-panel" id="panel-fertilizer" role="tabpanel" hidden>
+          <div class="care-panel__grid">
+            <div class="care-panel__content">
+              <h3>زمان و نوع کوددهی</h3>
+              <p class="lead">
+                تغذیهٔ متعادل یعنی میوهٔ درشت، پوست سالم و مقاومت بهتر در برابر تنش.
+                کود را همیشه با آبیاری همراه کنید و از تماس مستقیم کود شیمیایی با طوقه پرهیز نمایید.
+              </p>
+
+              <div class="timeline">
+                <div class="timeline__item">
+                  <div class="timeline__badge">بهمن – اسفند</div>
+                  <div class="timeline__body">
+                    <h4>کود پایهٔ آلی (زمستان / اواخر خواب)</h4>
+                    <ul>
+                      <li><a href="products/manure.html" class="product-link"><strong>کود حیوانی پوسیده</strong></a> (گاوی یا گوسفندی کاملاً پوسیده): ۱۵ تا ۳۰ کیلوگرم برای هر درخت بالغ، زیر سایه‌انداز و دور از تنه.</li>
+                    <li><strong>کمپوست</strong> یا <a href="products/vermicompost.html" class="product-link">ورمی‌کمپوست</a>: ۵ تا ۱۰ کیلوگرم.</li>
+                      <li>هدف: بهبود ساختمان خاک، مادهٔ آلی و فعالیت میکروبی.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline__item">
+                  <div class="timeline__badge">فروردین – اردیبهشت</div>
+                  <div class="timeline__body">
+                    <h4>کود ازت و شروع رشد رویشی</h4>
+                    <ul>
+                      <li><a href="products/urea.html" class="product-link"><strong>اوره</strong></a> یا کود کامل با ازت بالاتر (مثل ۲۰-۱۰-۱۰ یا مشابه): نیمی از نیاز ازتی سالانه در این زمان.</li>
+                      <li>تقریباً ۱۰۰–۲۰۰ گرم اوره برای درخت بالغ (بسته به سن و حاصلخیزی خاک) — ترجیحاً بر اساس آزمایش خاک.</li>
+                      <li>کودهای کامل <a href="products/npk.html" class="product-link">NPK</a> متعادل (مثلاً ۱۲-۱۲-۱۲) نیز در این دوره مناسب‌اند.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline__item">
+                  <div class="timeline__badge">خرداد – تیر</div>
+                  <div class="timeline__body">
+                    <h4>تقویت میوه‌بندی و رشد میوه</h4>
+                    <ul>
+                      <li>نیمهٔ دوم کود ازتی (در صورت نیاز) را قبل از شروع گرمای شدید مصرف کنید.</li>
+                      <li><strong>فسفر و پتاسیم</strong> اهمیت بیشتری پیدا می‌کنند: کودهایی مثل ۱۲-۱۲-۳۶ یا ۱۰-۱۰-۴۰ (طبق برچسب و سن درخت).</li>
+                      <li>محلول‌پاشی <a href="products/calcium.html" class="product-link">کلسیم</a> و بور (در صورت کمبود) برای کاهش ترک میوه و بهبود کیفیت پوست مفید است.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline__item">
+                  <div class="timeline__badge">مرداد – شهریور</div>
+                  <div class="timeline__body">
+                    <h4>پتاسیم و آماده‌سازی رنگ و طعم</h4>
+                    <ul>
+                      <li><a href="products/potassium-sulfate.html" class="product-link"><strong>سولفات پتاسیم</strong></a> یا کودهای پتاسه: کمک به رنگ‌گیری، شیرینی و مقاومت پوست.</li>
+                      <li>از مصرف زیاد ازت در این دوره خودداری کنید (رشد رویشی اضافه و تأخیر در رسیدگی).</li>
+                      <li>در صورت زردی بین‌رگبرگی: بررسی کمبود آهن/روی و در صورت تأیید، <a href="products/iron-chelate.html" class="product-link">کلات آهن</a> یا محلول‌پاشی ریزمغذی.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline__item">
+                  <div class="timeline__badge">پس از برداشت</div>
+                  <div class="timeline__body">
+                    <h4>بازیابی درخت</h4>
+                    <ul>
+                      <li>کود آلی سبک یا کمپوست برای بازسازی ذخیرهٔ غذایی.</li>
+                      <li>از کوددهی سنگین ازتی در پاییز دیرهنگام پرهیز کنید تا رشد نرم حساس به سرما ایجاد نشود.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tip-box tip-box--warn">
+                <strong>هشدار:</strong>
+                مقادیر دقیق کود باید بر اساس سن درخت، رقم، بافت خاک و ترجیحاً <em>آزمایش خاک</em> تنظیم شود.
+                اعداد بالا راهنمای کلی برای درختان بالغ در باغ معمولی هستند.
+              </div>
+            </div>
+            <figure class="care-panel__figure">
+              <img src="images/garden-orchard.jpg" alt="درختان انار باغ تورنگ در فصل رشد" width="800" height="800" loading="lazy">
+              <figcaption>تغذیهٔ متعادل = میوهٔ درشت و پوست سالم</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Pruning -->
+        <div class="care-panel" id="panel-prune" role="tabpanel" hidden>
+          <div class="care-panel__grid">
+            <div class="care-panel__content">
+              <h3>زمان و نحوه هرس درختان انار</h3>
+              <p class="lead">
+                انار معمولاً به صورت چندتنه یا تک‌تنه تربیت می‌شود.
+                هدف هرس: نور کافی داخل تاج، تهویه، حذف چوب بیمار و حفظ فرم بارده.
+              </p>
+
+              <div class="info-cards info-cards--2">
+                <article class="info-card">
+                  <h4>بهترین زمان هرس اصلی</h4>
+                  <ul>
+                    <li><strong>بهمن تا اوایل اسفند</strong> (خواب زمستانی، قبل از باز شدن جوانه‌ها)</li>
+                    <li>در مناطق خیلی سرد: پس از رفع خطر یخبندان شدید</li>
+                    <li>از هرس سنگین در تابستان خودداری کنید مگر برای حذف شاخهٔ بیمار</li>
+                  </ul>
+                </article>
+                <article class="info-card">
+                  <h4>هرس سبز (سبک)</h4>
+                  <ul>
+                    <li>اواخر بهار تا اوایل تابستان</li>
+                    <li>حذف پاجوش‌ها و نرک‌های مزاحم</li>
+                    <li>باز کردن مرکز تاج برای نور و هوا</li>
+                  </ul>
+                </article>
+              </div>
+
+              <h4 class="subheading">مراحل هرس زمستانه (عملی)</h4>
+              <ol class="steps">
+                <li>
+                  <strong>حذف چوب مرده و بیمار:</strong>
+                  شاخه‌های خشک، شکسته، آفت‌زده یا آلوده به شانکر را از پایه ببرید و از باغ خارج کنید.
+                </li>
+                <li>
+                  <strong>حذف پاجوش و تنه‌جوش:</strong>
+                  پاجوش‌های پای درخت و جوش‌های روی تنه را پاک کنید تا انرژی به تاج اصلی برود.
+                </li>
+                <li>
+                  <strong>باز کردن تاج:</strong>
+                  شاخه‌های درهم‌رفته و متقاطع را حذف کنید. نور باید به مرکز تاج برسد.
+                </li>
+                <li>
+                  <strong>حفظ اسکلت اصلی:</strong>
+                  در فرم چندتنه معمولاً ۳ تا ۵ تنهٔ قوی نگه داشته می‌شود؛ در تک‌تنه یک تنه اصلی و اسکلت متعادل.
+                </li>
+                <li>
+                  <strong>کوتاه‌سازی کنترل‌شده:</strong>
+                  نوک شاخه‌های خیلی بلند را برای کنترل ارتفاع کوتاه کنید؛ از سرزنی شدید همهٔ شاخه‌ها بپرهیزید.
+                </li>
+              </ol>
+
+              <div class="tip-box">
+                <strong>نکته ابزار:</strong>
+                قیچی و اره را قبل از کار ضدعفونی کنید (الکل یا محلول رقیق هیپوکلریت).
+                برش‌ها را صاف و کمی مایل بزنید و در زخم‌های بزرگ از چسب باغبانی استفاده کنید.
+              </div>
+            </div>
+            <figure class="care-panel__figure">
+              <img src="images/garden-pruning.jpg" alt="شاخه‌های هرس‌شده در باغ تورنگ" width="1000" height="750" loading="lazy">
+              <figcaption>هرس و آماده‌سازی باغ — عکس واقعی از باغ تورنگ</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Pest -->
+        <div class="care-panel" id="panel-pest" role="tabpanel" hidden>
+          <div class="care-panel__grid">
+            <div class="care-panel__content">
+              <h3>سمپاشی و کنترل آفات و بیماری‌ها</h3>
+              <p class="lead">
+                رویکرد پیشنهادی باغ تورنگ: <strong>مدیریت تلفیقی آفات (IPM)</strong> —
+                ابتدا پیشگیری و روش‌های مکانیکی/ارگانیک، سپس سموم هدفمند در زمان درست.
+                همیشه برچسب سم را بخوانید و دورهٔ کارنس تا برداشت را رعایت کنید.
+              </p>
+
+              <div class="pest-table-wrap">
+                <table class="pest-table">
+                  <thead>
+                    <tr>
+                      <th>زمان</th>
+                      <th>هدف / مشکل</th>
+                      <th>اقدام پیشنهادی</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>بهمن – اسفند</td>
+                      <td>زمستان‌گذرانی آفات و قارچ‌ها</td>
+                      <td>
+                        <a href="products/volk-oil.html" class="product-link">روغن ولک</a> +
+                        <a href="products/copper.html" class="product-link">قارچ‌کش مسی</a>
+                        (بردوفیکس یا اکسی‌کلرور مس) در خواب جوانه؛ پاکسازی بقایای آلوده از کف باغ
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>فروردین – اردیبهشت</td>
+                      <td>شته، شپشک، کنه تارتن اولیه</td>
+                      <td>
+                        <a href="products/agri-soap.html" class="product-link">صابون کشاورزی</a> /
+                        <a href="products/neem-oil.html" class="product-link">روغن نیم</a>؛
+                        در آلودگی شدید حشره‌کش‌های مجاز با مشورت گیاه‌پزشک؛ حمایت از کفشدوزک
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>اردیبهشت – خرداد</td>
+                      <td>کرم گلوگاه انار (آفت کلیدی)</td>
+                      <td>
+                        جمع‌آوری میوه‌های آلوده؛ تله‌های فرمونی؛ پوشاندن تاج میوه در باغ‌های کوچک؛
+                        سمپاشی هدفمند فقط در پیک پرواز حشرهٔ کامل (طبق پایش محلی)
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>خرداد – مرداد</td>
+                      <td>آفتاب‌سوختگی، کنه، سفیدک</td>
+                      <td>
+                        آبیاری منظم؛ محلول‌پاشی
+                        <a href="products/calcium.html" class="product-link">کلسیم</a>
+                        در صورت نیاز؛
+                        <a href="products/sulfur.html" class="product-link">گوگرد</a>
+                        یا قارچ‌کش مجاز برای سفیدک؛ کنه‌کش در صورت طغیان کنه
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>مرداد – مهر</td>
+                      <td>ترک میوه، مگس میوه، پوسیدگی</td>
+                      <td>
+                        ثبات رطوبت خاک؛ برداشت به‌موقع؛ حذف میوه‌های ترک‌خورده و پوسیده؛
+                        پرهیز از سمپاشی دیرهنگام نزدیک برداشت
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>پس از برداشت</td>
+                      <td>کاهش ذخیرهٔ آفت برای سال بعد</td>
+                      <td>
+                        جمع‌آوری میوه‌های ریخته و مومیایی؛ هرس شاخه‌های بیمار؛
+                        در صورت نیاز یک نوبت مسی سبک (با مشورت)
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h4 class="subheading">روش‌های ارگانیک و پیشگیرانه</h4>
+              <ul class="checklist">
+                <li>تهویهٔ تاج با هرس مناسب (کاهش رطوبت و بیماری قارچی)</li>
+                <li>حذف پاجوش‌ها و علف‌های هرز میزبان آفت</li>
+                <li>استفاده از کود متعادل — ازت زیاد = بافت نرم و حساس به آفت</li>
+                <li>تله‌های فرمونی و کارت‌های رنگی برای پایش</li>
+                <li>روغن‌های گیاهی، صابون کشاورزی و عصارهٔ سیر/فلفل برای آلودگی‌های خفیف</li>
+                <li>جلوگیری از زخم مکانیکی میوه و شاخه</li>
+              </ul>
+
+              <div class="tip-box tip-box--warn">
+                <strong>ایمنی:</strong>
+                سموم شیمیایی را فقط از منابع معتبر تهیه کنید، با دز توصیه‌شده مصرف نمایید،
+                از تجهیزات حفاظتی استفاده کنید و هرگز نزدیک زمان برداشت سم‌پاشی نکنید.
+                برای تشخیص دقیق آفت/بیماری با کلینیک گیاه‌پزشکی منطقه مشورت کنید.
+              </div>
+            </div>
+            <figure class="care-panel__figure">
+              <img src="images/garden-flowers.jpg" alt="شکوفه انار در باغ تورنگ — فصل پایش بهاره" width="800" height="600" loading="lazy">
+              <figcaption>پایش بهاره؛ بهترین زمان پیشگیری از آفات</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Seasonal -->
+        <div class="care-panel" id="panel-seasonal" role="tabpanel" hidden>
+          <div class="seasonal-grid">
+            <article class="season-card season-card--spring">
+              <div class="season-card__icon">🌸</div>
+              <h3>بهار</h3>
+              <p class="season-card__months">فروردین · اردیبهشت · خرداد</p>
+              <ul>
+                <li>آغاز آبیاری منظم پس از بیدار شدن درخت</li>
+                <li>کود ازتی و کامل در ابتدای فصل</li>
+                <li>کنترل شته و پایش کرم گلوگاه</li>
+                <li>حذف پاجوش‌ها و هرس سبز سبک</li>
+                <li>مالچ‌پاشی و کنترل علف‌هرز</li>
+                <li>محافظت از شکوفه در برابر باد شدید و تگرگ (در حد امکان)</li>
+              </ul>
+              <img src="images/garden-flowers.jpg" alt="شکوفه انار در بهار — باغ تورنگ" loading="lazy" width="400" height="300">
+            </article>
+            <article class="season-card season-card--summer">
+              <div class="season-card__icon">☀️</div>
+              <h3>تابستان</h3>
+              <p class="season-card__months">تیر · مرداد · شهریور</p>
+              <ul>
+                <li>آبیاری عمیق و منظم؛ پرهیز از تنش خشکی</li>
+                <li>کود پتاسه برای کیفیت میوه</li>
+                <li>پایش کنه، آفتاب‌سوختگی و ترک میوه</li>
+                <li>جمع‌آوری میوه‌های آلوده به کرم گلوگاه</li>
+                <li>سایه‌اندازی موقت در مناطق خیلی گرم (در صورت امکان)</li>
+                <li>عدم هرس سنگین</li>
+              </ul>
+              <img src="images/garden-orchard.jpg" alt="باغ انار تورنگ در تابستان" loading="lazy" width="400" height="300">
+            </article>
+            <article class="season-card season-card--autumn">
+              <div class="season-card__icon">🍂</div>
+              <h3>پاییز</h3>
+              <p class="season-card__months">مهر · آبان · آذر</p>
+              <ul>
+                <li>برداشت در زمان رسیدگی کامل (رنگ و صدای میوه)</li>
+                <li>کاهش تدریجی آبیاری پس از برداشت</li>
+                <li>جمع‌آوری میوه‌های ریخته و بقایای آلوده</li>
+                <li>کود آلی سبک برای بازیابی</li>
+                <li>آماده‌سازی باغ برای خواب زمستانی</li>
+                <li>بررسی سلامت تنه و طوقه</li>
+              </ul>
+              <img src="images/garden-sunset-trees.jpg" alt="غروب پاییزی اطراف باغ تورنگ" loading="lazy" width="400" height="300">
+            </article>
+            <article class="season-card season-card--winter">
+              <div class="season-card__icon">❄️</div>
+              <h3>زمستان</h3>
+              <p class="season-card__months">دی · بهمن · اسفند</p>
+              <ul>
+                <li>هرس اصلی اسکلت و حذف چوب بیمار</li>
+                <li>کود حیوانی پوسیده و اصلاح خاک</li>
+                <li>سمپاشی زمستانه (روغن ولک + مس)</li>
+                <li>آبیاری بسیار محدود</li>
+                <li>محافظت نهال‌های جوان از یخبندان شدید</li>
+                <li>سرویس ابزار و برنامه‌ریزی سال آینده</li>
+              </ul>
+              <img src="images/garden-mist.jpg" alt="مه و طبیعت اطراف باغ تورنگ در فصل سرد" loading="lazy" width="400" height="300">
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products: Pesticides & Fertilizers -->
+    <section class="section products" id="products" data-section-panel="products">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">شناخت مواد</span>
+          <h2 class="section__title">سم‌ها و کودهای معروف انار</h2>
+          <p class="section__desc">
+            معرفی کاربردی کودها و بخشی از سموم رایج — فهرست کامل و دسته‌بندی‌شده سم‌ها را در
+            <a href="pesticides.html" class="product-link">صفحه سم‌ها</a> ببینید.
+          </p>
+        </div>
+
+        <div class="products-intro">
+          <img src="images/garden-flowers.jpg" alt="شکوفه انار در باغ تورنگ" width="480" height="480" loading="lazy">
+          <div>
+            <h3>از شناخت ماده تا مصرف درست</h3>
+            <p>
+              هر کود و سمی زمان، دز و احتیاط خودش را دارد. در این بخش ابتدا با نقش هر ماده آشنا می‌شوید،
+              سپس می‌توانید صفحهٔ اختصاصی آن را باز کنید یا نامش را در <a href="#calendar">تقویم مراقبتی</a> دنبال نمایید.
+            </p>
+            <p class="products-disclaimer">
+              اطلاعات آموزشی هستند و جایگزین برچسب رسمی محصول یا توصیهٔ گیاه‌پزشک محلی نمی‌شوند.
+            </p>
+          </div>
+        </div>
+
+        <div class="products-group">
+          <div class="products-group__head">
+            <h3>کودها و ریزمغذی‌ها</h3>
+            <span class="products-group__count">۷ مورد</span>
+          </div>
+          <div class="product-cards">
+            <article class="product-card product-card--fert">
+              <span class="product-card__badge">کود آلی</span>
+              <h4><a href="products/manure.html" class="product-link">کود حیوانی پوسیده</a></h4>
+              <p>پایهٔ حاصلخیزی خاک در زمستان؛ بهبود ساختمان خاک و تغذیهٔ تدریجی ریشه.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> بهمن – اسفند</li>
+                <li><strong>دز کلی:</strong> ۱۵–۳۰ کیلو برای درخت بالغ</li>
+              </ul>
+              <a href="products/manure.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+            <article class="product-card product-card--fert">
+              <span class="product-card__badge">کود آلی</span>
+              <h4><a href="products/vermicompost.html" class="product-link">ورمی‌کمپوست</a></h4>
+              <p>مادهٔ آلی غنی برای فعال‌سازی زیستی خاک و جذب بهتر عناصر.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> زمستان و بهار</li>
+                <li><strong>دز کلی:</strong> ۵–۱۰ کیلو برای درخت بالغ</li>
+              </ul>
+              <a href="products/vermicompost.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+            <article class="product-card product-card--fert">
+              <span class="product-card__badge">کود شیمیایی</span>
+              <h4><a href="products/urea.html" class="product-link">اوره</a></h4>
+              <p>منبع اصلی ازت برای رشد رویشی بهاره و سبز شدن تاج درخت.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> فروردین – اردیبهشت</li>
+                <li><strong>دز کلی:</strong> ۱۰۰–۲۰۰ گرم درخت بالغ</li>
+              </ul>
+              <a href="products/urea.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+            <article class="product-card product-card--fert">
+              <span class="product-card__badge">کود شیمیایی</span>
+              <h4><a href="products/npk.html" class="product-link">کود کامل NPK</a></h4>
+              <p>تغذیهٔ متعادل ازت، فسفر و پتاسیم در شروع فصل رشد.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> فروردین – خرداد</li>
+                <li><strong>دز کلی:</strong> طبق برچسب و سن درخت</li>
+              </ul>
+              <a href="products/npk.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+            <article class="product-card product-card--fert">
+              <span class="product-card__badge">کود شیمیایی</span>
+              <h4><a href="products/potassium-sulfate.html" class="product-link">سولفات پتاسیم</a></h4>
+              <p>بهبود رنگ، طعم و استحکام پوست میوه در دوره رسیدگی.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> خرداد – شهریور</li>
+                <li><strong>دز کلی:</strong> ۱۰۰–۲۵۰ گرم درخت بالغ</li>
+              </ul>
+              <a href="products/potassium-sulfate.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+            <article class="product-card product-card--fert">
+              <span class="product-card__badge">ریزمغذی</span>
+              <h4><a href="products/iron-chelate.html" class="product-link">کلات آهن</a></h4>
+              <p>رفع زردی برگ در خاک‌های آهکی و بهبود فتوسنتز.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> بهار و اوایل تابستان</li>
+                <li><strong>دز کلی:</strong> طبق برچسب (ترجیحاً EDDHA)</li>
+              </ul>
+              <a href="products/iron-chelate.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+            <article class="product-card product-card--fert">
+              <span class="product-card__badge">ریزمغذی</span>
+              <h4><a href="products/calcium.html" class="product-link">کود کلسیم</a></h4>
+              <p>تقویت پوست میوه و کمک به کاهش ترک‌خوردگی انار.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> خرداد – مرداد</li>
+                <li><strong>دز کلی:</strong> محلول‌پاشی طبق برچسب</li>
+              </ul>
+              <a href="products/calcium.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="products-group">
+          <div class="products-group__head">
+            <h3>سموم و مواد کنترل آفات و بیماری‌ها</h3>
+            <span class="products-group__count">۵ مورد</span>
+          </div>
+          <div class="product-cards">
+            <article class="product-card product-card--pest">
+              <span class="product-card__badge">روغن باغبانی</span>
+              <h4><a href="products/volk-oil.html" class="product-link">روغن ولک</a></h4>
+              <p>سمپاشی زمستانه برای کاهش جمعیت زمستان‌گذران شپشک و کنه.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> بهمن – اسفند</li>
+                <li><strong>دز کلی:</strong> معمولاً ۱٫۵–۲٫۵٪</li>
+              </ul>
+              <a href="products/volk-oil.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+            <article class="product-card product-card--pest">
+              <span class="product-card__badge">قارچ‌کش</span>
+              <h4><a href="products/copper.html" class="product-link">قارچ‌کش مسی</a></h4>
+              <p>پیشگیری از بیماری‌های قارچی؛ همراه روغن ولک در برنامه زمستانه.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> زمستان و اوایل بهار</li>
+                <li><strong>دز کلی:</strong> طبق نوع مس و برچسب</li>
+              </ul>
+              <a href="products/copper.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+            <article class="product-card product-card--pest">
+              <span class="product-card__badge">حشره‌کش تماسی</span>
+              <h4><a href="products/agri-soap.html" class="product-link">صابون کشاورزی</a></h4>
+              <p>کنترل شته و آفات مکنده با رویکرد کم‌خطرتر و تماسی.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> فروردین – خرداد</li>
+                <li><strong>دز کلی:</strong> محلول‌پاشی طبق برچسب</li>
+              </ul>
+              <a href="products/agri-soap.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+            <article class="product-card product-card--pest">
+              <span class="product-card__badge">آفت‌کش گیاهی</span>
+              <h4><a href="products/neem-oil.html" class="product-link">روغن نیم</a></h4>
+              <p>کمک به مدیریت تلفیقی آفات مکنده در آلودگی‌های خفیف تا متوسط.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> بهار و اوایل تابستان</li>
+                <li><strong>دز کلی:</strong> طبق برچسب تجاری</li>
+              </ul>
+              <a href="products/neem-oil.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+            <article class="product-card product-card--pest">
+              <span class="product-card__badge">قارچ‌کش</span>
+              <h4><a href="products/sulfur.html" class="product-link">گوگرد</a></h4>
+              <p>کنترل سفیدک و کمک به کاهش برخی کنه‌ها در دمای مناسب.</p>
+              <ul class="product-card__meta">
+                <li><strong>زمان:</strong> بهار – تابستان (با احتیاط گرما)</li>
+                <li><strong>دز کلی:</strong> طبق برچسب</li>
+              </ul>
+              <a href="products/sulfur.html" class="product-card__more">مشاهده جزئیات ←</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools: Calculator -->
+    <section class="section tools" id="tools" data-section-panel="tools">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">ابزار باغدار</span>
+          <h2 class="section__title">ماشین‌حساب کود و سم</h2>
+          <p class="section__desc">
+            سن درخت و تعداد را وارد کنید تا مقدار تقریبی پیشنهادی برای مواد رایج باغ انار محاسبه شود
+          </p>
+        </div>
+
+        <div class="calculator">
+          <div class="calculator__form">
+            <div class="form-group">
+              <label for="treeAge">سن تقریبی درخت (سال)</label>
+              <input type="number" id="treeAge" min="1" max="40" value="8" inputmode="numeric">
+            </div>
+            <div class="form-group">
+              <label for="treeCount">تعداد درخت</label>
+              <input type="number" id="treeCount" min="1" max="5000" value="10" inputmode="numeric">
+            </div>
+            <div class="form-group">
+              <label for="calcType">نوع محاسبه</label>
+              <select id="calcType">
+                <option value="all">همه مواد پرکاربرد</option>
+                <option value="fert">فقط کودها</option>
+                <option value="pest">فقط سموم / روغن‌ها</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn--primary btn--full" id="calcBtn">محاسبه پیشنهاد</button>
+            <p class="calculator__note">
+              مقادیر تقریبی و آموزشی هستند. آزمایش خاک، برچسب محصول و نظر گیاه‌پزشک اولویت دارد.
+            </p>
+          </div>
+          <div class="calculator__results" id="calcResults" aria-live="polite">
+            <div class="calculator__empty">
+              <p>پس از وارد کردن سن و تعداد درخت، دکمهٔ محاسبه را بزنید.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yearly Calendar -->
+    <section class="section calendar-section" id="calendar" data-section-panel="calendar">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">برنامه‌ریزی</span>
+          <h2 class="section__title">تقویم مراقبتی سالانه</h2>
+          <p class="section__desc">
+            جدول تعاملی ماه‌به‌ماه — فیلتر فصلی، نام‌های قابل کلیک کود و سم، و نسخهٔ چاپی/PDF
+          </p>
+        </div>
+
+        <div class="calendar-toolbar">
+          <div class="calendar-filters" role="group" aria-label="فیلتر فصل">
+            <button type="button" class="filter-btn is-active" data-filter="all">همه سال</button>
+            <button type="button" class="filter-btn" data-filter="spring">بهار</button>
+            <button type="button" class="filter-btn" data-filter="summer">تابستان</button>
+            <button type="button" class="filter-btn" data-filter="autumn">پاییز</button>
+            <button type="button" class="filter-btn" data-filter="winter">زمستان</button>
+          </div>
+          <div class="calendar-actions">
+            <label class="calendar-month-label" for="monthFilter">ماه:</label>
+            <select id="monthFilter" class="calendar-month-select">
+              <option value="all">همه ماه‌ها</option>
+              <option value="farvardin">فروردین</option>
+              <option value="ordibehesht">اردیبهشت</option>
+              <option value="khordad">خرداد</option>
+              <option value="tir">تیر</option>
+              <option value="mordad">مرداد</option>
+              <option value="shahrivar">شهریور</option>
+              <option value="mehr">مهر</option>
+              <option value="aban">آبان</option>
+              <option value="azar">آذر</option>
+              <option value="dey">دی</option>
+              <option value="bahman">بهمن</option>
+              <option value="esfand">اسفند</option>
+            </select>
+            <a href="calendar-print.html" class="btn btn--primary btn--sm calendar-pdf-btn" target="_blank" rel="noopener" id="calendarPdfBtn">
+              ⬇ دانلود / چاپ PDF تقویم
+            </a>
+          </div>
+        </div>
+
+        <div class="calendar-pdf-banner">
+          <div>
+            <strong>نسخهٔ چاپی تقویم مراقبتی</strong>
+            <p>جدول کامل سالانه را به‌صورت تمیز و حرفه‌ای چاپ کنید یا با «Save as PDF» ذخیره نمایید.</p>
+          </div>
+          <a href="calendar-print.html" class="btn btn--primary" target="_blank" rel="noopener">باز کردن نسخه PDF / چاپ</a>
+        </div>
+
+        <div class="calendar-legend">
+          <span><i class="dot dot--water"></i> آبیاری</span>
+          <span><i class="dot dot--fert"></i> کود</span>
+          <span><i class="dot dot--prune"></i> هرس</span>
+          <span><i class="dot dot--spray"></i> سم / پایش</span>
+          <span><i class="dot dot--harvest"></i> برداشت</span>
+          <span class="legend-hint">روی نام کود و سم کلیک کنید</span>
+        </div>
+
+        <div class="calendar-scroll calendar-scroll--pro">
+          <table class="year-calendar year-calendar--pro" id="careCalendar">
+            <thead>
+              <tr>
+                <th>ماه</th>
+                <th>فصل</th>
+                <th>آبیاری</th>
+                <th>کودها (قابل کلیک)</th>
+                <th>سموم و کنترل (قابل کلیک)</th>
+                <th>هرس و سایر</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-season="spring" data-month="farvardin">
+                <td><span class="month-pill">فروردین</span></td>
+                <td><span class="season-tag season-tag--spring">بهار</span></td>
+                <td>شروع منظم · هر ۱۰–۱۴ روز</td>
+                <td>
+                  <a href="products/urea.html" class="cal-link cal-link--fert">اوره</a>
+                  <a href="products/npk.html" class="cal-link cal-link--fert">کود کامل NPK</a>
+                </td>
+                <td>
+                  <a href="products/agri-soap.html" class="cal-link cal-link--pest">صابون کشاورزی</a>
+                  <span class="cal-note">پایش شته</span>
+                </td>
+                <td>حذف پاجوش · مالچ</td>
+              </tr>
+              <tr data-season="spring" data-month="ordibehesht">
+                <td><span class="month-pill">اردیبهشت</span></td>
+                <td><span class="season-tag season-tag--spring">بهار</span></td>
+                <td>هر ۱۰–۱۴ روز</td>
+                <td>
+                  <a href="products/npk.html" class="cal-link cal-link--fert">NPK</a>
+                  <a href="products/iron-chelate.html" class="cal-link cal-link--fert">کلات آهن</a>
+                  <span class="cal-note">در صورت زردی</span>
+                </td>
+                <td>
+                  <a href="products/agri-soap.html" class="cal-link cal-link--pest">صابون کشاورزی</a>
+                  <a href="products/neem-oil.html" class="cal-link cal-link--pest">روغن نیم</a>
+                  <span class="cal-note">شروع پایش کرم گلوگاه</span>
+                </td>
+                <td>هرس سبز سبک · گل‌دهی</td>
+              </tr>
+              <tr data-season="spring" data-month="khordad">
+                <td><span class="month-pill">خرداد</span></td>
+                <td><span class="season-tag season-tag--spring">بهار</span></td>
+                <td>هر ۷–۱۲ روز</td>
+                <td>
+                  <a href="products/potassium-sulfate.html" class="cal-link cal-link--fert">سولفات پتاسیم</a>
+                  <a href="products/calcium.html" class="cal-link cal-link--fert">کود کلسیم</a>
+                </td>
+                <td>
+                  <a href="products/neem-oil.html" class="cal-link cal-link--pest">روغن نیم</a>
+                  <span class="cal-note">اوج توجه کرم گلوگاه · تله فرمونی</span>
+                </td>
+                <td>حذف نرک · تنک میوه</td>
+              </tr>
+              <tr data-season="summer" data-month="tir">
+                <td><span class="month-pill">تیر</span></td>
+                <td><span class="season-tag season-tag--summer">تابستان</span></td>
+                <td>هر ۷–۱۰ روز · عمیق</td>
+                <td>
+                  <a href="products/potassium-sulfate.html" class="cal-link cal-link--fert">سولفات پتاسیم</a>
+                  <a href="products/calcium.html" class="cal-link cal-link--fert">کود کلسیم</a>
+                </td>
+                <td>
+                  <a href="products/sulfur.html" class="cal-link cal-link--pest">گوگرد</a>
+                  <span class="cal-note">کنه · سفیدک · آفتاب‌سوختگی</span>
+                </td>
+                <td>ثبات رطوبت خاک</td>
+              </tr>
+              <tr data-season="summer" data-month="mordad">
+                <td><span class="month-pill">مرداد</span></td>
+                <td><span class="season-tag season-tag--summer">تابستان</span></td>
+                <td>هر ۷–۱۰ روز</td>
+                <td>
+                  <a href="products/potassium-sulfate.html" class="cal-link cal-link--fert">سولفات پتاسیم</a>
+                  <a href="products/calcium.html" class="cal-link cal-link--fert">کود کلسیم</a>
+                </td>
+                <td>
+                  <span class="cal-note">حداقل سم · پایش ترک میوه</span>
+                </td>
+                <td>رنگ‌گیری میوه</td>
+              </tr>
+              <tr data-season="summer" data-month="shahrivar">
+                <td><span class="month-pill">شهریور</span></td>
+                <td><span class="season-tag season-tag--summer">تابستان</span></td>
+                <td>منظم تا نزدیک برداشت</td>
+                <td>
+                  <span class="cal-note">توقف ازت</span>
+                </td>
+                <td>
+                  <span class="cal-note">رعایت کارنس · پرهیز از سم دیرهنگام</span>
+                </td>
+                <td>آماده‌باش برداشت</td>
+              </tr>
+              <tr class="row-harvest" data-season="autumn" data-month="mehr">
+                <td><span class="month-pill">مهر</span></td>
+                <td><span class="season-tag season-tag--autumn">پاییز</span></td>
+                <td>کاهش پس از برداشت</td>
+                <td>
+                  <a href="products/vermicompost.html" class="cal-link cal-link--fert">ورمی‌کمپوست</a>
+                  <span class="cal-note">کود آلی سبک</span>
+                </td>
+                <td>
+                  <span class="cal-note">جمع‌آوری میوه آلوده</span>
+                </td>
+                <td class="highlight-cell">برداشت اصلی</td>
+              </tr>
+              <tr data-season="autumn" data-month="aban">
+                <td><span class="month-pill">آبان</span></td>
+                <td><span class="season-tag season-tag--autumn">پاییز</span></td>
+                <td>هر ۱۴–۲۰ روز</td>
+                <td>
+                  <span class="cal-note">—</span>
+                </td>
+                <td>
+                  <span class="cal-note">پاکسازی کف باغ</span>
+                </td>
+                <td>پایان برداشت دیررس</td>
+              </tr>
+              <tr data-season="autumn" data-month="azar">
+                <td><span class="month-pill">آذر</span></td>
+                <td><span class="season-tag season-tag--autumn">پاییز</span></td>
+                <td>کاهش / باران‌محور</td>
+                <td><span class="cal-note">—</span></td>
+                <td><span class="cal-note">—</span></td>
+                <td>ورود به خواب</td>
+              </tr>
+              <tr data-season="winter" data-month="dey">
+                <td><span class="month-pill">دی</span></td>
+                <td><span class="season-tag season-tag--winter">زمستان</span></td>
+                <td>حداقلی</td>
+                <td><span class="cal-note">—</span></td>
+                <td><span class="cal-note">—</span></td>
+                <td>برنامه‌ریزی هرس · بازدید طوقه</td>
+              </tr>
+              <tr class="row-key" data-season="winter" data-month="bahman">
+                <td><span class="month-pill">بهمن</span></td>
+                <td><span class="season-tag season-tag--winter">زمستان</span></td>
+                <td>در صورت خشکی شدید</td>
+                <td>
+                  <a href="products/manure.html" class="cal-link cal-link--fert">کود حیوانی پوسیده</a>
+                  <a href="products/vermicompost.html" class="cal-link cal-link--fert">ورمی‌کمپوست</a>
+                </td>
+                <td>
+                  <a href="products/volk-oil.html" class="cal-link cal-link--pest">روغن ولک</a>
+                  <a href="products/copper.html" class="cal-link cal-link--pest">قارچ‌کش مسی</a>
+                </td>
+                <td class="highlight-cell">هرس اصلی · ضدعفونی ابزار</td>
+              </tr>
+              <tr class="row-key" data-season="winter" data-month="esfand">
+                <td><span class="month-pill">اسفند</span></td>
+                <td><span class="season-tag season-tag--winter">زمستان</span></td>
+                <td>آماده‌سازی بهار</td>
+                <td>
+                  <a href="products/manure.html" class="cal-link cal-link--fert">کود حیوانی پوسیده</a>
+                  <span class="cal-note">تکمیل کود پایه</span>
+                </td>
+                <td>
+                  <a href="products/volk-oil.html" class="cal-link cal-link--pest">روغن ولک</a>
+                  <a href="products/copper.html" class="cal-link cal-link--pest">قارچ‌کش مسی</a>
+                </td>
+                <td>اتمام هرس · آماده‌سازی آبیاری</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="calendar-note">
+          <img src="images/garden-orchard.jpg" alt="نمایی از باغ انار تورنگ" width="400" height="400" loading="lazy">
+          <div>
+            <h3>چگونه از این تقویم استفاده کنیم؟</h3>
+            <p>
+              روی نام هر کود یا سم کلیک کنید تا صفحهٔ خلاصهٔ کاربردی آن باز شود.
+              این جدول چارچوب کلی باغ‌های معتدل و نیمه‌خشک ایران است؛ زمان دقیق سمپاشی کرم گلوگاه و کنه را با
+              <strong>پایش محلی</strong> و کارشناس حفظ نباتات تنظیم کنید.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Successful People -->
+    <!-- Growth stages -->
+    <section class="section growth" id="growth" data-section-panel="growth">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">مسیر رشد</span>
+          <h2 class="section__title">مراحل رشد درخت انار</h2>
+          <p class="section__desc">از نهال تا درخت بارده — تصویر و راهنمای عملی هر مرحله</p>
+        </div>
+
+        <div class="growth-timeline" aria-label="مراحل رشد درخت انار">
+          <article class="growth-stage">
+            <div class="growth-stage__media">
+              <img src="images/stage-1.jpg" alt="مرحله نهال و آماده‌سازی زمین" loading="lazy" width="800" height="600">
+              <span class="growth-stage__badge">مرحله ۱</span>
+            </div>
+            <div class="growth-stage__body">
+              <h3>نهال و استقرار اولیه</h3>
+              <p class="growth-stage__age">سال ۰ تا ۱</p>
+              <p>کاشت در خاک با زهکشی مناسب، آبیاری منظم بدون غرقاب، محافظت از باد و حیوانات، حذف علف‌هرز پای نهال.</p>
+              <ul>
+                <li>فاصله کاشت استاندارد رعایت شود</li>
+                <li>کود شیمیایی سنگین ندهید</li>
+                <li>مالچ سبک دور طوقه (با فاصله از تنه)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="growth-stage">
+            <div class="growth-stage__media">
+              <img src="images/stage-2.jpg" alt="مرحله رشد رویشی و شکوفه‌دهی اولیه" loading="lazy" width="800" height="600">
+              <span class="growth-stage__badge">مرحله ۲</span>
+            </div>
+            <div class="growth-stage__body">
+              <h3>رشد رویشی و اسکلت‌سازی</h3>
+              <p class="growth-stage__age">سال ۱ تا ۳</p>
+              <p>تاج و اسکلت اصلی شکل می‌گیرد. تمرکز روی آبیاری یکنواخت، حذف پاجوش، و تربیت فرم تک‌تنه یا چندتنه.</p>
+              <ul>
+                <li>هرس تربیتی سبک</li>
+                <li>ماده آلی برای ریشه</li>
+                <li>پایش شته و آفات مکنده</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="growth-stage">
+            <div class="growth-stage__media">
+              <img src="images/stage-3.jpg" alt="درختان جوان انار در ردیف باغ" loading="lazy" width="800" height="600">
+              <span class="growth-stage__badge">مرحله ۳</span>
+            </div>
+            <div class="growth-stage__body">
+              <h3>درخت جوان و ورود به باردهی</h3>
+              <p class="growth-stage__age">سال ۳ تا ۵</p>
+              <p>گل و میوه محدود آغاز می‌شود. تغذیه متعادل شروع می‌شود؛ از ازت بیش از حد که رشد نرم ایجاد می‌کند پرهیز کنید.</p>
+              <ul>
+                <li>شروع کوددهی برنامه‌دار</li>
+                <li>پایش کرم گلوگاه از بهار</li>
+                <li>حفظ تعادل رشد و بار</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="growth-stage">
+            <div class="growth-stage__media">
+              <img src="images/stage-4.jpg" alt="باغ در حال بلوغ و رشد کامل تاج" loading="lazy" width="800" height="600">
+              <span class="growth-stage__badge">مرحله ۴</span>
+            </div>
+            <div class="growth-stage__body">
+              <h3>بلوغ اقتصادی و باردهی منظم</h3>
+              <p class="growth-stage__age">سال ۵ تا ۷+</p>
+              <p>تاج کامل‌تر و عملکرد اقتصادی جدی‌تر می‌شود. تقویم سالانه آبیاری، کود، هرس و سمپاشی اهمیت بیشتری دارد.</p>
+              <ul>
+                <li>اجرای کامل <a href="#calendar" data-nav-section="calendar">تقویم مراقبتی</a></li>
+                <li>هرس زمستانه منظم</li>
+                <li>مدیریت کیفیت پوست و ترک میوه</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="growth-stage growth-stage--full">
+            <div class="growth-stage__media">
+              <img src="images/stage-5.jpg" alt="درختان بالغ انار در باغ تورنگ" loading="lazy" width="800" height="600">
+              <span class="growth-stage__badge">مرحله ۵</span>
+            </div>
+            <div class="growth-stage__body">
+              <h3>درخت بالغ پربار و پایدار</h3>
+              <p class="growth-stage__age">سال ۷ به بعد</p>
+              <p>هدف: عملکرد پایدار، میوه باکیفیت و سلامت درخت. تغذیه دقیق‌تر، پایش آفات و جوان‌سازی تاج با هرس هوشمند.</p>
+              <ul>
+                <li>آزمایش خاک دوره‌ای</li>
+                <li>جایگزینی شاخه‌های پیر</li>
+                <li>برداشت اصولی و بهداشت پس از برداشت</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section people" id="people" data-section-panel="people">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">الگوهای الهام‌بخش</span>
+          <h2 class="section__title">افراد موفق در حوزه انار</h2>
+          <p class="section__desc">
+            داستان‌هایی کوتاه از باغداران و کارآفرینانی که انار را به برند، صادرات و دانش تبدیل کردند
+          </p>
+        </div>
+
+        <div class="people-grid">
+          <article class="person-card">
+            <div class="person-card__avatar person-card__avatar--1" aria-hidden="true">سا</div>
+            <div class="person-card__body">
+              <span class="person-card__place">ایران · ساوه و مرکزی</span>
+              <h3>باغداران پیشکسوت انار ساوه</h3>
+              <p>
+                ساوه یکی از قطب‌های تاریخی انار ایران است. نسل‌های باغدار با انتخاب رقم مناسب اقلیم،
+                آبیاری منظم در تابستان و برداشت دقیق، برندی از کیفیت ساخته‌اند که در بازار داخلی شناخته می‌شود.
+              </p>
+              <div class="person-card__secrets">
+                <h4>رازهای موفقیت</h4>
+                <ul>
+                  <li>پایداری بر رقم‌های سازگار با منطقه</li>
+                  <li>جلوگیری از تنش آبی ناگهانی برای کاهش ترک میوه</li>
+                  <li>انتقال تجربه نسل‌به‌نسل همراه با یادگیری روش‌های جدید</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-card__avatar person-card__avatar--2" aria-hidden="true">یز</div>
+            <div class="person-card__body">
+              <span class="person-card__place">ایران · یزد و مناطق خشک</span>
+              <h3>باغداران انار مناطق کویری ایران</h3>
+              <p>
+                در اقلیم خشک مرکزی ایران، موفقیت با مدیریت آب گره خورده است. باغدارانی که مالچ،
+                آبیاری عمیق و تغذیه متعادل را جدی گرفتند، حتی در تابستان‌های سخت بار کیفی حفظ کردند.
+              </p>
+              <div class="person-card__secrets">
+                <h4>رازهای موفقیت</h4>
+                <ul>
+                  <li>هر قطره آب با برنامه و در عمق ریشه</li>
+                  <li>تقویت ماده آلی خاک برای نگهداشت رطوبت</li>
+                  <li>هرس باز برای تهویه و کاهش بیماری</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-card__avatar person-card__avatar--3" aria-hidden="true">PR</div>
+            <div class="person-card__body">
+              <span class="person-card__place">آمریکا · کالیفرنیا</span>
+              <h3>لیندا و استیوارت رسنیک (POM Wonderful)</h3>
+              <p>
+                این زوج کارآفرین با سرمایه‌گذاری روی باغ‌های وسیع انار در کالیفرنیا و برندسازی آب‌میوه و محصولات فرآوری‌شده،
+                انار را از میوه‌ای سنتی به محصول جهانی و سلامت‌محور تبدیل کردند.
+              </p>
+              <div class="person-card__secrets">
+                <h4>رازهای موفقیت</h4>
+                <ul>
+                  <li>تمرکز روی کیفیت یکنواخت در مقیاس بزرگ</li>
+                  <li>ارزش‌افزوده از طریق فرآوری و برند</li>
+                  <li>بازاریابی هوشمند بر پایه فواید سلامتی</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-card__avatar person-card__avatar--4" aria-hidden="true">IN</div>
+            <div class="person-card__body">
+              <span class="person-card__place">هند · سولاپور و ماهاراشترا</span>
+              <h3>باغداران مدرن کمربند انار هند</h3>
+              <p>
+                منطقه سولاپور به یکی از قطب‌های تجاری انار هند تبدیل شده است. باغداران با رقم‌های تجاری،
+                مدیریت آفات هدفمند و اتصال به بازار صادرات، درآمد باغ را پایدارتر کرده‌اند.
+              </p>
+              <div class="person-card__secrets">
+                <h4>رازهای موفقیت</h4>
+                <ul>
+                  <li>انتخاب رقم بازارپسند و یکدست</li>
+                  <li>پایش منظم آفات به‌جای سمپاشی بی‌برنامه</li>
+                  <li>سازماندهی تعاونی و فروش هماهنگ</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-card__avatar person-card__avatar--5" aria-hidden="true">AF</div>
+            <div class="person-card__body">
+              <span class="person-card__place">افغانستان · قندهار</span>
+              <h3>باغداران انار قندهار</h3>
+              <p>
+                انار قندهار به شیرینی و کیفیت شهرت جهانی دارد. بسیاری از باغداران با وجود چالش‌های زیرساختی،
+                با نگهداری سنتی دقیق و حفظ اصالت رقم محلی، محصولی ممتاز به بازارهای منطقه‌ای رسانده‌اند.
+              </p>
+              <div class="person-card__secrets">
+                <h4>رازهای موفقیت</h4>
+                <ul>
+                  <li>حفظ و تکثیر رقم‌های بومی مرغوب</li>
+                  <li>برداشت و جابه‌جایی با کمترین آسیب به پوست</li>
+                  <li>اتکا به شهرت کیفیت به‌عنوان سرمایه برند</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="person-card__avatar person-card__avatar--6" aria-hidden="true">ES</div>
+            <div class="person-card__body">
+              <span class="person-card__place">اسپانیا · الچه (Elche)</span>
+              <h3>تولیدکنندگان انار منطقه الچه</h3>
+              <p>
+                در جنوب‌شرقی اسپانیا، باغداران الچه با استانداردهای اروپایی تولید، بسته‌بندی حرفه‌ای و
+                برندسازی جغرافیایی، انار را به محصول صادراتی با ارزش افزوده تبدیل کرده‌اند.
+              </p>
+              <div class="person-card__secrets">
+                <h4>رازهای موفقیت</h4>
+                <ul>
+                  <li>رعایت استاندارد کیفیت و ردیابی محصول</li>
+                  <li>بسته‌بندی جذاب برای بازار تازه</li>
+                  <li>ترکیب گردشگری کشاورزی و هویت محلی</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="people-takeaway">
+          <h3>درس مشترک همهٔ موفق‌ها</h3>
+          <p>
+            کیفیت پایدار از <strong>آب منظم</strong>، <strong>تغذیه متعادل</strong>، <strong>پایش آفات</strong> و
+            <strong>احترام به اقلیم و رقم</strong> می‌آید. برند و صادرات وقتی معنا پیدا می‌کند که باغ، سال‌به‌سال محصول سالم تحویل دهد.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pest & Disease Guide -->
+    <section class="section pests" id="pests" data-section-panel="pests">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">تشخیص سریع</span>
+          <h2 class="section__title">راهنمای شناسایی آفات و بیماری‌ها</h2>
+          <p class="section__desc">علائم رایج، تصویر راهنما و اقدام عملی کوتاه برای باغ انار</p>
+        </div>
+        <div class="pest-id-grid">
+          <article class="pest-id-card" data-search="شته شپشک مکنده برگ">
+            <img src="images/pest-aphid.jpg" alt="شته روی برگ انار" loading="lazy" width="640" height="480">
+            <div class="pest-id-card__body">
+              <span class="pest-id-card__tag">آفت</span>
+              <h3>شته</h3>
+              <p><strong>علائم:</strong> تجمع حشرات کوچک روی جوانه و پشت برگ، چسبندگی عسلک، پیچ‌خوردگی برگ.</p>
+              <p><strong>اقدام:</strong> شست‌وشو با آب؛ <a href="products/agri-soap.html" class="product-link">صابون کشاورزی</a> یا <a href="products/neem-oil.html" class="product-link">روغن نیم</a>؛ حمایت از کفشدوزک.</p>
+            </div>
+          </article>
+          <article class="pest-id-card" data-search="کرم گلوگاه انار سوراخ میوه">
+            <img src="images/pest-borer.jpg" alt="آسیب کرم گلوگاه روی میوه انار" loading="lazy" width="640" height="480">
+            <div class="pest-id-card__body">
+              <span class="pest-id-card__tag">آفت کلیدی</span>
+              <h3>کرم گلوگاه انار</h3>
+              <p><strong>علائم:</strong> سوراخ نزدیک تاج میوه، پوسیدگی داخلی، ریزش میوه آلوده.</p>
+              <p><strong>اقدام:</strong> جمع‌آوری میوه آلوده؛ تله فرمونی؛ پایش از اردیبهشت–خرداد؛ سم هدفمند فقط با توصیه محلی.</p>
+            </div>
+          </article>
+          <article class="pest-id-card" data-search="سفیدک قارچ برگ پودری">
+            <img src="images/pest-mildew.jpg" alt="سفیدک پودری روی برگ انار" loading="lazy" width="640" height="480">
+            <div class="pest-id-card__body">
+              <span class="pest-id-card__tag">بیماری</span>
+              <h3>سفیدک پودری</h3>
+              <p><strong>علائم:</strong> پوشش سفید آردی روی برگ و سرشاخه، کاهش رشد.</p>
+              <p><strong>اقدام:</strong> تهویه تاج با هرس؛ <a href="products/sulfur.html" class="product-link">گوگرد</a> در دمای مناسب؛ پرهیز از ازت زیاد.</p>
+            </div>
+          </article>
+          <article class="pest-id-card" data-search="ترک میوه آفتاب سوختگی">
+            <img src="images/garden-orchard.jpg" alt="درختان انار باغ تورنگ — مراقبت از کیفیت میوه" loading="lazy" width="640" height="480">
+            <div class="pest-id-card__body">
+              <span class="pest-id-card__tag">فیزیولوژیک</span>
+              <h3>ترک‌خوردگی و آفتاب‌سوختگی</h3>
+              <p><strong>علائم:</strong> شکاف پوست پس از باران/آبیاری ناگهانی؛ سوختگی سمت آفتاب‌گیر.</p>
+              <p><strong>اقدام:</strong> آبیاری یکنواخت؛ <a href="products/calcium.html" class="product-link">کود کلسیم</a>؛ مالچ؛ پرهیز از تنش خشکی طولانی.</p>
+            </div>
+          </article>
+          <article class="pest-id-card" data-search="کنه تارتن زردی برگ">
+            <img src="images/garden-flowers.jpg" alt="برگ و شاخه انار در باغ تورنگ" loading="lazy" width="640" height="480">
+            <div class="pest-id-card__body">
+              <span class="pest-id-card__tag">آفت</span>
+              <h3>کنه تارتن</h3>
+              <p><strong>علائم:</strong> نقطه‌نقطه شدن برگ، تار ریز، زردی در هوای گرم و خشک.</p>
+              <p><strong>اقدام:</strong> افزایش رطوبت نسبی با آبیاری منظم؛ صابون/روغن در آلودگی خفیف؛ کنه‌کش مجاز در طغیان.</p>
+            </div>
+          </article>
+          <article class="pest-id-card" data-search="زردی آهن کلروز">
+            <img src="images/garden-field.jpg" alt="زمین کشت و نهال در باغ تورنگ" loading="lazy" width="640" height="480">
+            <div class="pest-id-card__body">
+              <span class="pest-id-card__tag">کمبود غذایی</span>
+              <h3>زردی برگ (کمبود آهن)</h3>
+              <p><strong>علائم:</strong> زردی بین‌رگبرگی برگ‌های جوان در خاک آهکی.</p>
+              <p><strong>اقدام:</strong> <a href="products/iron-chelate.html" class="product-link">کلات آهن</a> (ترجیحاً EDDHA)؛ بهبود ماده آلی خاک.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Harvest & Storage -->
+    <section class="section harvest" id="harvest" data-section-panel="harvest">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">پس از باغ</span>
+          <h2 class="section__title">برداشت، انبارداری و مراقبت پس از برداشت</h2>
+          <p class="section__desc">نکات عملی برای حفظ کیفیت میوه از درخت تا انبار</p>
+        </div>
+        <div class="harvest-grid">
+          <article class="info-block">
+            <h3>زمان برداشت</h3>
+            <ul>
+              <li>رنگ پوست رقم به رنگ نهایی نزدیک شده باشد.</li>
+              <li>صدای زنگ‌مانند هنگام ضربه ملایم (در برخی ارقام).</li>
+              <li>دانه‌ها آبدار و شیرین/ملس متناسب با رقم باشند.</li>
+              <li>برداشت معمولاً از مهر آغاز می‌شود (بسته به منطقه و رقم).</li>
+            </ul>
+          </article>
+          <article class="info-block">
+            <h3>نحوه برداشت</h3>
+            <ul>
+              <li>میوه‌ها را با قیچی ببرید؛ نکشید تا شاخه آسیب نبیند.</li>
+              <li>از ضربه و پرتاب جداً پرهیز کنید (پوست حساس است).</li>
+              <li>میوه‌های ترک‌خورده و آلوده را جدا کنید.</li>
+              <li>در خنکای صبح برداشت کنید.</li>
+            </ul>
+          </article>
+          <article class="info-block">
+            <h3>انبارداری</h3>
+            <ul>
+              <li>محیط خنک، خشک و با تهویه (حدود ۵–۷°C ایده‌آل صنعتی).</li>
+              <li>رطوبت نسبی متوسط؛ از انباشت مرطوب جلوگیری کنید.</li>
+              <li>جعبه‌های کم‌عمق و لایه‌بندی ملایم.</li>
+              <li>بازرسی دوره‌ای برای حذف میوهٔ در حال فساد.</li>
+            </ul>
+          </article>
+          <article class="info-block info-block--accent">
+            <h3>پس از برداشت در باغ</h3>
+            <ul>
+              <li>جمع‌آوری میوه‌های ریخته و مومیایی.</li>
+              <li>کاهش تدریجی آبیاری.</li>
+              <li>کود آلی سبک برای بازیابی درخت.</li>
+              <li>برنامه‌ریزی هرس و سم زمستانه.</li>
+            </ul>
+          </article>
+        </div>
+        <figure class="harvest-banner">
+          <img src="images/garden-orchard.jpg" alt="فصل رشد و برداشت در باغ تورنگ" loading="lazy" width="1200" height="675">
+          <figcaption>برداشت به‌موقع و جابه‌جایی ملایم = ماندگاری بیشتر</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Organic vs Chemical -->
+    <section class="section organic" id="organic" data-section-panel="organic">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">انتخاب آگاهانه</span>
+          <h2 class="section__title">روش ارگانیک در برابر شیمیایی</h2>
+          <p class="section__desc">مقایسهٔ کاربردی برای مدیریت تغذیه و آفات در باغ انار</p>
+        </div>
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>موضوع</th>
+                <th>رویکرد ارگانیک / IPM</th>
+                <th>رویکرد شیمیایی متعارف</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>تغذیه</td>
+                <td>کود حیوانی پوسیده، ورمی‌کمپوست، مالچ، تقویت زیستی خاک</td>
+                <td>اوره، NPK، ریزمغذی‌های شیمیایی با دز مشخص</td>
+              </tr>
+              <tr>
+                <td>کنترل آفت</td>
+                <td>پایش، تله، صابون کشاورزی، روغن نیم، حذف مکانیکی</td>
+                <td>حشره‌کش‌ها و کنه‌کش‌های مجاز در پیک آلودگی</td>
+              </tr>
+              <tr>
+                <td>بیماری</td>
+                <td>هرس تهویه، بهداشت باغ، مس و گوگرد در برنامه پیشگیرانه</td>
+                <td>قارچ‌کش‌های سیستمیک/تماسی طبق توصیه</td>
+              </tr>
+              <tr>
+                <td>مزایا</td>
+                <td>پایداری خاک، باقی‌مانده کمتر، حمایت از دشمنان طبیعی</td>
+                <td>اثر سریع‌تر در طغیان، کنترل دقیق‌تر کمبود عناصر</td>
+              </tr>
+              <tr>
+                <td>محدودیت</td>
+                <td>گاهی کندتر؛ نیاز به پایش مداوم</td>
+                <td>ریسک مقاومت آفت، باقی‌مانده، هزینه و ایمنی</td>
+              </tr>
+              <tr>
+                <td>پیشنهاد باغ تورنگ</td>
+                <td colspan="2">ترکیب هوشمند: پایه ارگانیک + مداخله شیمیایی هدفمند فقط در صورت نیاز (IPM)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq" data-section-panel="faq">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">پرسش و پاسخ</span>
+          <h2 class="section__title">سؤالات متداول درباره انار</h2>
+          <p class="section__desc">پاسخ‌های کوتاه و کاربردی به رایج‌ترین دغدغه‌های باغداران</p>
+        </div>
+        <div class="faq-list" id="faqList">
+          <details class="faq-item" data-search="آبیاری تابستان ترک میوه">
+            <summary>چرا میوه‌های انار ترک می‌خورند؟</summary>
+            <div class="faq-item__body">
+              <p>معمولاً به‌خاطر نوسان رطوبت خاک: خشکی طولانی و سپس آبیاری یا باران سنگین. آبیاری منظم و عمیق، مالچ، و در صورت نیاز تغذیه <a href="products/calcium.html" class="product-link">کلسیم</a> کمک می‌کند. از غرقاب ناگهانی پس از تنش خشکی بپرهیزید.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="هرس زمستان بهمن اسفند">
+            <summary>بهترین زمان هرس اصلی کی است؟</summary>
+            <div class="faq-item__body">
+              <p>در خواب زمستانی، معمولاً بهمن تا اوایل اسفند، قبل از باز شدن جوانه‌ها. شاخه بیمار، پاجوش و تاج درهم را اولویت دهید. هرس سنگین تابستانه توصیه نمی‌شود.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="کرم گلوگاه کنترل">
+            <summary>مهم‌ترین آفت انار چیست و چه کنم؟</summary>
+            <div class="faq-item__body">
+              <p>در بسیاری از مناطق ایران، <strong>کرم گلوگاه انار</strong> آفت کلیدی است. پایش از اردیبهشت–خرداد، جمع‌آوری میوه آلوده، بهداشت کف باغ و در صورت نیاز تله فرمونی/سم هدفمند با توصیه محلی پایه کنترل است.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="کود بهار اوره NPK نهال">
+            <summary>از چه سنی به درخت کود شیمیایی بدهیم؟</summary>
+            <div class="faq-item__body">
+              <p>نهال جوان بیشتر به آب منظم و ماده آلی نیاز دارد. از سال‌های بعد با دز کم شروع کنید و ترجیحاً با آزمایش خاک تنظیم نمایید. از <a href="#tools" data-nav-section="tools">ماشین‌حساب کود و سم</a> برای برآورد تقریبی استفاده کنید.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="سمپاشی زمستانه روغن ولک مس">
+            <summary>سمپاشی زمستانه لازم است؟</summary>
+            <div class="faq-item__body">
+              <p>بله، به‌عنوان پیشگیری بسیار مفید است: <a href="products/volk-oil.html" class="product-link">روغن ولک</a> + <a href="products/copper.html" class="product-link">قارچ‌کش مسی</a> در بهمن–اسفند، در هوای بدون یخبندان و قبل از تورم شدید جوانه.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="فاصله کاشت نهال انار">
+            <summary>فاصله کاشت نهال انار چقدر باشد؟</summary>
+            <div class="faq-item__body">
+              <p>بسته به رقم و ماشین‌آلات، معمولاً حدود ۳×۴ تا ۴×۵ متر (یا مشابه) رایج است. تاج باید در بلوغ نور و هوا داشته باشد؛ کاشت خیلی متراکم تهویه را کم و بیماری را زیاد می‌کند.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="خاک مناسب انار pH">
+            <summary>انار چه خاکی می‌پسندد؟</summary>
+            <div class="faq-item__body">
+              <p>خاک با زهکشی خوب، نسبتاً سبک تا متوسط، و pH اغلب در محدوده کمی اسیدی تا کمی قلیایی. در خاک‌های آهکی کمبود آهن شایع است؛ ماده آلی و در صورت نیاز <a href="products/iron-chelate.html" class="product-link">کلات آهن</a> کمک می‌کند.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="زمان باردهی نهال">
+            <summary>نهال انار از چه سالی میوه می‌دهد؟</summary>
+            <div class="faq-item__body">
+              <p>بسته به رقم و مراقبت، اغلب از سال ۳ تا ۵ گل و میوه محدود دیده می‌شود و باردهی اقتصادی معمولاً از حدود سال ۵–۷ جدی‌تر می‌شود. جزئیات در بخش <a href="#growth" data-nav-section="growth">مراحل رشد درخت</a>.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="آبیاری قطره ای فاصله تابستان">
+            <summary>فاصله آبیاری تابستان چقدر باشد؟</summary>
+            <div class="faq-item__body">
+              <p>معمولاً هر ۷ تا ۱۰ روز آبیاری عمیق؛ در خاک سبک کوتاه‌تر. اصل مهم: ثبات رطوبت، نه خشکی و غرقاب متناوب. سیستم قطره‌ای با مدیریت درست عالی است.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="زردی برگ آهن">
+            <summary>برگ‌های جوان زرد شده‌اند؛ چه کنم؟</summary>
+            <div class="faq-item__body">
+              <p>اگر زردی بین‌رگبرگی روی برگ‌های جوان است، کمبود آهن محتمل است (به‌ویژه خاک آهکی). آبیاری و زهکشی را بررسی کنید و در صورت تأیید از <a href="products/iron-chelate.html" class="product-link">کلات آهن</a> استفاده کنید.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="پاجوش حذف">
+            <summary>پاجوش‌ها را باید حذف کنم؟</summary>
+            <div class="faq-item__body">
+              <p>بله، در بیشتر فرم‌های تربیت تاج، پاجوش و تنه‌جوش انرژی را هدر می‌دهند. در طول فصل به‌طور منظم حذف کنید؛ در هرس زمستانه نیز پاکسازی کامل انجام دهید.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="انبارداری نگهداری میوه">
+            <summary>انار را چطور نگه داریم تا دیرتر خراب شود؟</summary>
+            <div class="faq-item__body">
+              <p>محیط خنک و با تهویه، بدون ضربه، جدا کردن میوه آسیب‌دیده. جزئیات بیشتر در بخش <a href="#harvest" data-nav-section="harvest">برداشت و انبارداری</a>.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="ارگانیک شیمیایی سم">
+            <summary>می‌توان فقط ارگانیک باغ را اداره کرد؟</summary>
+            <div class="faq-item__body">
+              <p>در بسیاری موارد با پایش، بهداشت باغ، کود آلی و روش‌های کم‌خطر (مثل صابون کشاورزی) فشار آفت کم می‌ماند. در طغیان شدید، مداخله هدفمند ممکن است لازم باشد. مقایسه کامل در <a href="#organic" data-nav-section="organic">ارگانیک / شیمیایی</a>.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="بازدید باغ تورنگ تماس تلگرام">
+            <summary>چطور با مالکان باغ تورنگ تماس بگیرم؟</summary>
+            <div class="faq-item__body">
+              <p>با <strong>آرش بارانی</strong> (<a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>) یا <strong>جواد بارانی</strong> (<a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>) تماس بگیرید. در تلگرام: <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">@kovid_zist</a>. موقعیت در بخش <a href="#contact" data-nav-section="contact">تماس و نقشه</a>.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-search="نصب اپلیکیشن PWA">
+            <summary>چطور سایت را مثل اپ روی گوشی نصب کنم؟</summary>
+            <div class="faq-item__body">
+              <p>این سایت به‌صورت PWA قابل نصب است. در مرورگر موبایل گزینه «Add to Home Screen» / «نصب برنامه» را بزنید تا میانبر اپ‌مانند باغ تورنگ روی صفحه اصلی گوشی قرار گیرد.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery" id="gallery" data-section-panel="gallery">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">تصاویر</span>
+          <h2 class="section__title">گالری تصاویر</h2>
+          <p class="section__desc">عکس‌های واقعی از باغ تورنگ — برای بزرگ‌نمایی روی هر تصویر کلیک کنید</p>
+        </div>
+        <div class="gallery-filters" role="group" aria-label="دسته گالری">
+          <button type="button" class="filter-btn is-active" data-gallery="all">همه</button>
+          <button type="button" class="filter-btn" data-gallery="orchard">باغ و طبیعت</button>
+          <button type="button" class="filter-btn" data-gallery="flower">شکوفه انار</button>
+          <button type="button" class="filter-btn" data-gallery="care">مراقبت باغ</button>
+        </div>
+        <div class="gallery__grid" id="galleryGrid">
+          <figure class="gallery__item gallery__item--wide" data-category="orchard">
+            <img src="images/garden-orchard.jpg" alt="ردیف درختان انار در باغ تورنگ" loading="lazy" width="1200" height="675">
+            <figcaption>ردیف درختان انار — باغ تورنگ</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--portrait" data-category="flower">
+            <img src="images/garden-flowers.jpg" alt="شکوفه‌های قرمز انار در غروب" loading="lazy" width="800" height="1200">
+            <figcaption>شکوفه انار در نور غروب</figcaption>
+          </figure>
+          <figure class="gallery__item" data-category="orchard">
+            <img src="images/garden-field.jpg" alt="زمین کشت و تپه‌های سرسبز اطراف باغ" loading="lazy" width="1200" height="675">
+            <figcaption>زمین کشت در بهار</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--wide" data-category="orchard">
+            <img src="images/garden-sunset-rays.jpg" alt="غروب با پرتوهای نور بر فراز باغ تورنگ" loading="lazy" width="1200" height="675">
+            <figcaption>غروب باشکوه روی باغ</figcaption>
+          </figure>
+          <figure class="gallery__item" data-category="care">
+            <img src="images/garden-pruning.jpg" alt="شاخه‌های هرس‌شده و آماده‌سازی باغ" loading="lazy" width="1200" height="675">
+            <figcaption>هرس و آماده‌سازی باغ</figcaption>
+          </figure>
+          <figure class="gallery__item" data-category="orchard">
+            <img src="images/garden-mist.jpg" alt="مه صبحگاهی روی تپه‌های اطراف باغ" loading="lazy" width="1200" height="675">
+            <figcaption>مه و سرسبزی اطراف باغ</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--wide" data-category="orchard">
+            <img src="images/garden-hero.jpg" alt="نمای دره و دشت از بلندی نزدیک باغ" loading="lazy" width="1200" height="675">
+            <figcaption>نمای دره از بلندی‌های باغ</figcaption>
+          </figure>
+          <figure class="gallery__item" data-category="orchard">
+            <img src="images/garden-sunset-trees.jpg" alt="غروب میان درختان اطراف باغ تورنگ" loading="lazy" width="1200" height="675">
+            <figcaption>غروب میان درختان</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox__close" id="lightboxClose" aria-label="بستن">&times;</button>
+      <button class="lightbox__prev" id="lightboxPrev" aria-label="قبلی">›</button>
+      <button class="lightbox__next" id="lightboxNext" aria-label="بعدی">‹</button>
+      <img src="" alt="" id="lightboxImg">
+      <p class="lightbox__caption" id="lightboxCaption"></p>
+    </div>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" data-section-panel="contact">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">ارتباط و موقعیت</span>
+          <h2 class="section__title">تماس با ما</h2>
+          <p class="section__desc">آرش بارانی و جواد بارانی — پاسخگویی مستقیم، نقشه باغ و شبکه‌های اجتماعی</p>
+        </div>
+
+        <div class="contact-owners-strip">
+          <div class="contact-owner">
+            <strong>آرش بارانی</strong>
+            <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+            <a class="chip-link" href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام</a>
+          </div>
+          <div class="contact-owner">
+            <strong>جواد بارانی</strong>
+            <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+            <a class="chip-link" href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام</a>
+          </div>
+        </div>
+
+        <div class="contact__grid contact__grid--3">
+          <div class="contact__info">
+            <ul class="contact__details">
+              <li>
+                <span class="contact__label">نام باغ</span>
+                <span>باغ تورنگ (Toorang Orchard)</span>
+              </li>
+              <li>
+                <span class="contact__label">مالکان</span>
+                <span>آرش بارانی و جواد بارانی</span>
+              </li>
+              <li>
+                <span class="contact__label">موبایل</span>
+                <span class="contact-phones">
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                </span>
+              </li>
+              <li>
+                <span class="contact__label">مختصات جغرافیایی</span>
+                <span dir="ltr">36.880246, 54.716844</span>
+              </li>
+              <li>
+                <span class="contact__label">ساعات پاسخگویی</span>
+                <span>همه‌روزه ۹ صبح تا ۶ عصر</span>
+              </li>
+              <li>
+                <span class="contact__label">ایمیل</span>
+                <a href="mailto:info@toorang.garden">info@toorang.garden</a>
+              </li>
+            </ul>
+
+            <div class="social-links">
+              <a class="social-link social-link--tg" href="https://t.me/kovid_zist" target="_blank" rel="noopener" aria-label="تلگرام @kovid_zist">تلگرام @kovid_zist</a>
+              <a class="social-link social-link--phone" href="tel:+989373595307" aria-label="تماس با آرش بارانی">تماس ۱</a>
+              <a class="social-link social-link--phone" href="tel:+989364244010" aria-label="تماس با جواد بارانی">تماس ۲</a>
+            </div>
+            <p class="social-note">برای پیام سریع از تلگرام <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">@kovid_zist</a> استفاده کنید.</p>
+          </div>
+
+          <form class="contact__form" id="contactForm" action="#" method="post">
+            <div class="form-group">
+              <label for="name">نام و نام خانوادگی</label>
+              <input type="text" id="name" name="name" required placeholder="نام شما" autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="phone">شماره تماس</label>
+              <input type="tel" id="phone" name="phone" required placeholder="۰۹۱۲..." autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="subject">موضوع</label>
+              <select id="subject" name="subject">
+                <option value="visit">بازدید از باغ</option>
+                <option value="advice">مشاوره نگهداری</option>
+                <option value="guide">سوال درباره راهنما</option>
+                <option value="other">سایر</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">پیام</label>
+              <textarea id="message" name="message" rows="5" required placeholder="پیام خود را بنویسید..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">ارسال پیام</button>
+            <p class="form-success" id="formSuccess" hidden>پیام شما با موفقیت ثبت شد. به‌زودی با شما تماس می‌گیریم.</p>
+          </form>
+
+          <div class="contact-map-wrap">
+            <h3 class="contact-map__title">موقعیت باغ روی نقشه</h3>
+            <div class="contact-map">
+              <iframe
+                title="نقشه باغ تورنگ"
+                src="https://maps.google.com/maps?q=36.880246,54.716844&z=16&hl=fa&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen></iframe>
+            </div>
+            <a class="btn btn--ghost btn--full" href="https://www.google.com/maps?q=36.880246,54.716844" target="_blank" rel="noopener">باز کردن در گوگل‌مپ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  </div><!-- /.site-shell -->
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__icon" aria-hidden="true">◆</span>
+        <strong>باغ تورنگ</strong>
+        <p>آرش بارانی و جواد بارانی — باغی برای انار؛ دانش برای باغدار</p>
+      </div>
+      <nav class="footer__nav" aria-label="لینک‌های پاورقی">
+        <a href="#home" data-nav-section="home">خانه</a>
+        <a href="#owners" data-nav-section="owners">مالکان</a>
+        <a href="#care" data-nav-section="care">نگهداری</a>
+        <a href="pesticides.html">سم‌ها</a>
+        <a href="shop.html">فروشگاه</a>
+        <a href="#tools" data-nav-section="tools">ماشین‌حساب</a>
+        <a href="#calendar" data-nav-section="calendar">تقویم</a>
+        <a href="#pests" data-nav-section="pests">آفات</a>
+        <a href="#faq" data-nav-section="faq">FAQ</a>
+        <a href="#gallery" data-nav-section="gallery">گالری</a>
+        <a href="#contact" data-nav-section="contact">تماس</a>
+      </nav>
+      <div class="footer__phones">
+        <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+        <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+      </div>
+      <p class="footer__copy">© ۱۴۰۵ باغ تورنگ — تمامی حقوق محفوظ است.</p>
+    </div>
+  </footer>
+
+  <!-- Floating contact dock -->
+  <div class="float-dock" id="floatDock" aria-label="تماس سریع">
+    <button type="button" class="float-dock__toggle" id="floatDockToggle" aria-expanded="false" aria-controls="floatDockMenu" title="تماس سریع">
+      <span class="float-dock__toggle-icon">☎</span>
+      <span class="float-dock__toggle-label">تماس</span>
+    </button>
+    <div class="float-dock__menu" id="floatDockMenu" hidden>
+      <a class="float-btn float-btn--tg" href="https://t.me/kovid_zist" target="_blank" rel="noopener" title="تلگرام @kovid_zist">
+        <span class="float-btn__icon" aria-hidden="true">✈</span>
+        <span class="float-btn__text">تلگرام<br><small>@kovid_zist</small></span>
+      </a>
+      <a class="float-btn float-btn--phone" href="tel:+989373595307" title="تماس آرش بارانی">
+        <span class="float-btn__icon" aria-hidden="true">۱</span>
+        <span class="float-btn__text">آرش بارانی<br><small dir="ltr">09373595307</small></span>
+      </a>
+      <a class="float-btn float-btn--phone2" href="tel:+989364244010" title="تماس جواد بارانی">
+        <span class="float-btn__icon" aria-hidden="true">۲</span>
+        <span class="float-btn__text">جواد بارانی<br><small dir="ltr">09364244010</small></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="pwa-toast" id="pwaToast" hidden>
+    <p>باغ تورنگ را مثل اپ روی گوشی نصب کنید</p>
+    <button type="button" class="btn btn--sm btn--primary" id="pwaInstallBtn">نصب</button>
+    <button type="button" class="pwa-toast__close" id="pwaToastClose" aria-label="بستن">×</button>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/night-sky.js" defer></script>
+</body>
+</html>

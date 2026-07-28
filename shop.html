@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="فروشگاه باغ تورنگ — نهال انار، انجیر، گل ساعتی، سپیدار و صنوبر. قیمت با تماس.">
+  <meta name="theme-color" content="#9b1b30" id="metaThemeColor">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>فروشگاه | باغ تورنگ</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("toorang-theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="page-shop">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__owners">مالکان: <strong>آرش بارانی</strong> و <strong>جواد بارانی</strong></p>
+      <div class="topbar__phones">
+        <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+        <span class="topbar__sep">|</span>
+        <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header is-scrolled" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__icon" aria-hidden="true">◆</span>
+        <span class="logo__text">باغ تورنگ</span>
+      </a>
+
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="تغییر حالت روشن/تاریک" title="حالت تاریک / روشن">
+        <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">☾</span>
+        <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀</span>
+      </button>
+
+      <button class="nav-toggle" id="navToggle" aria-label="منوی اصلی" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="ناوبری اصلی">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">خانه</a></li>
+          <li><a href="index.html#about" class="nav__link">درباره</a></li>
+          <li><a href="index.html#care" class="nav__link">نگهداری</a></li>
+          <li><a href="shop.html" class="nav__link is-active">فروشگاه</a></li>
+          <li><a href="index.html#gallery" class="nav__link">گالری</a></li>
+          <li><a href="index.html#contact" class="nav__link nav__link--cta">تماس</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shop-main">
+    <section class="shop-hero">
+      <div class="container shop-hero__inner">
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+          <a href="index.html">خانه</a>
+          <span>/</span>
+          <span>فروشگاه</span>
+        </nav>
+        <span class="section__tag">فروشگاه باغ تورنگ</span>
+        <h1 class="shop-hero__title">فروشگاه</h1>
+        <p class="shop-hero__desc">
+          نهال‌های منتخب، محصولات گل ساعتی و درختان جنگلی — برای استعلام قیمت و سفارش با ما در تماس باشید.
+        </p>
+        <div class="shop-hero__contacts">
+          <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+          <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+          <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shop-section">
+      <div class="container">
+        <div class="shop-filters" role="group" aria-label="فیلتر دسته محصولات">
+          <button type="button" class="filter-btn is-active" data-shop-filter="all">همه</button>
+          <button type="button" class="filter-btn" data-shop-filter="passion">گل ساعتی</button>
+          <button type="button" class="filter-btn" data-shop-filter="fig">انجیر</button>
+          <button type="button" class="filter-btn" data-shop-filter="pomegranate">انار</button>
+          <button type="button" class="filter-btn" data-shop-filter="tree">درختان</button>
+        </div>
+
+                <div class="shop-grid" id="shopGrid">
+          <article class="shop-card" data-category="passion">
+            <a href="shop/passion-sapling.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/passion-sapling.jpg" alt="نهال گل ساعتی" width="800" height="800" loading="lazy">
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">گل ساعتی</span>
+                <h2 class="shop-card__title">نهال گل ساعتی</h2>
+                <p class="shop-card__desc">نهال گل ساعتی (پشن فروت) مناسب کاشت در باغ و فضای حیاط.</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/passion-sapling.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+
+          <article class="shop-card" data-category="passion">
+            <a href="shop/passion-leaves.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/passion-leaves.jpg" alt="برگ خشک‌شده گل ساعتی" width="800" height="800" loading="lazy">
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">گل ساعتی</span>
+                <h2 class="shop-card__title">برگ خشک‌شده گل ساعتی</h2>
+                <p class="shop-card__desc">برگ خشک گل ساعتی — مناسب مصرف دمنوش و کاربردهای سنتی.</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/passion-leaves.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+
+          <article class="shop-card" data-category="passion">
+            <a href="shop/passion-flowers.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/passion-flowers.jpg" alt="گل خشک‌شده گل ساعتی" width="800" height="800" loading="lazy">
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">گل ساعتی</span>
+                <h2 class="shop-card__title">گل خشک‌شده گل ساعتی</h2>
+                <p class="shop-card__desc">گل خشک‌شده گل ساعتی با کیفیت باغ، مناسب دمنوش و تزئین.</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/passion-flowers.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+
+          <article class="shop-card shop-card--seasonal" data-category="passion">
+            <a href="shop/passion-fruit.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/passion-fruit.jpg" alt="پشن فروت میوه گل ساعتی" width="800" height="800" loading="lazy">
+                <span class="shop-card__badge">فصلی</span>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">گل ساعتی · فصلی</span>
+                <h2 class="shop-card__title">پشن فروت (میوه گل ساعتی)</h2>
+                <p class="shop-card__desc">میوه تازه گل ساعتی — فقط در فصل باردهی.</p>
+                <p class="shop-card__season"><strong>فصل عرضه:</strong> از اردیبهشت تا پایان تابستان</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/passion-fruit.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+
+          <article class="shop-card" data-category="fig">
+            <a href="shop/fig-japanese.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/fig-japanese.jpg" alt="نهال انجیر ژاپنی" width="800" height="800" loading="lazy">
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">انجیر</span>
+                <h2 class="shop-card__title">نهال انجیر ژاپنی</h2>
+                <p class="shop-card__desc">نهال انجیر ژاپنی — رشد مناسب و میوه خوش‌طعم.</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/fig-japanese.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+
+          <article class="shop-card" data-category="fig">
+            <a href="shop/fig-golab.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/fig-golab.jpg" alt="نهال انجیر گلاب" width="800" height="800" loading="lazy">
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">انجیر</span>
+                <h2 class="shop-card__title">نهال انجیر گلاب</h2>
+                <p class="shop-card__desc">نهال انجیر گلاب — رقم محبوب با عطر و طعم دلپذیر.</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/fig-golab.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+
+          <article class="shop-card" data-category="fig">
+            <a href="shop/fig-black.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/fig-black.jpg" alt="نهال انجیر سیاه" width="800" height="800" loading="lazy">
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">انجیر</span>
+                <h2 class="shop-card__title">نهال انجیر سیاه</h2>
+                <p class="shop-card__desc">نهال انجیر سیاه — پوست تیره و گوشت شیرین.</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/fig-black.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+
+          <article class="shop-card" data-category="pomegranate">
+            <a href="shop/pomegranate-black.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/pomegranate-black.jpg" alt="نهال انار سیاه" width="800" height="800" loading="lazy">
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">انار</span>
+                <h2 class="shop-card__title">نهال انار سیاه</h2>
+                <p class="shop-card__desc">نهال انار سیاه — رقم خاص با ظاهر و دانه‌های متمایز.</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/pomegranate-black.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+
+          <article class="shop-card" data-category="pomegranate">
+            <a href="shop/pomegranate-malas.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/pomegranate-malas.jpg" alt="نهال انار ملس ممتاز" width="800" height="800" loading="lazy">
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">انار</span>
+                <h2 class="shop-card__title">نهال انار ملس ممتاز</h2>
+                <p class="shop-card__desc">نهال انار ملس ممتاز — تعادل شیرینی و ترشی، کیفیت باغ تورنگ.</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/pomegranate-malas.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+
+          <article class="shop-card" data-category="tree">
+            <a href="shop/poplar.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/poplar.jpg" alt="نهال سپیدار" width="800" height="800" loading="lazy">
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">درختان</span>
+                <h2 class="shop-card__title">نهال سپیدار</h2>
+                <p class="shop-card__desc">نهال سپیدار — رشد سریع، مناسب بادشکن و فضای سبز.</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/poplar.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+
+          <article class="shop-card" data-category="tree">
+            <a href="shop/spruce.html" class="shop-card__link">
+              <div class="shop-card__media">
+                <img src="images/shop/spruce.jpg" alt="نهال صنوبر" width="800" height="800" loading="lazy">
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__cat">درختان</span>
+                <h2 class="shop-card__title">نهال صنوبر</h2>
+                <p class="shop-card__desc">نهال صنوبر — مناسب کاشت حاشیه‌ای، بادشکن و فضای سبز.</p>
+              </div>
+            </a>
+            <div class="shop-card__footer">
+              <div class="shop-price" tabindex="0">
+                <button type="button" class="shop-price__trigger" aria-expanded="false">تماس گرفته شود<span class="shop-price__hint">کلیک یا نگه داشتن موس برای تماس</span></button>
+                <div class="shop-price__panel" hidden>
+                  <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+                  <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+                  <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">تلگرام @kovid_zist</a>
+                </div>
+              </div>
+              <a href="shop/spruce.html" class="shop-card__more">مشاهده جزئیات ←</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="shop-note">
+          <h3>نحوه سفارش</h3>
+          <p>
+            روی «تماس گرفته شود» کلیک یا نگه دارید تا شماره‌ها و تلگرام نمایش داده شود.
+            موجودی پشن فروت فقط از <strong>اردیبهشت تا پایان تابستان</strong> است.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__icon" aria-hidden="true">◆</span>
+        <strong>باغ تورنگ</strong>
+        <p>آرش بارانی و جواد بارانی — فروش نهال و محصولات باغ</p>
+      </div>
+      <nav class="footer__nav" aria-label="لینک‌های پاورقی">
+        <a href="index.html">خانه</a>
+        <a href="shop.html">فروشگاه</a>
+        <a href="index.html#contact">تماس</a>
+      </nav>
+      <div class="footer__phones">
+        <a href="tel:+989373595307" dir="ltr">۰۹۳۷۳۵۹۵۳۰۷</a>
+        <a href="tel:+989364244010" dir="ltr">۰۹۳۶۴۲۴۴۰۱۰</a>
+        <a href="https://t.me/kovid_zist" target="_blank" rel="noopener">@kovid_zist</a>
+      </div>
+      <p class="footer__copy">© ۱۴۰۵ باغ تورنگ — تمامی حقوق محفوظ است.</p>
+    </div>
+  </footer>
+
+  <div class="float-dock" id="floatDock" aria-label="تماس سریع">
+    <button type="button" class="float-dock__toggle" id="floatDockToggle" aria-expanded="false" aria-controls="floatDockMenu" title="تماس سریع">
+      <span class="float-dock__toggle-icon">☎</span>
+      <span class="float-dock__toggle-label">تماس</span>
+    </button>
+    <div class="float-dock__menu" id="floatDockMenu" hidden>
+      <a class="float-btn float-btn--tg" href="https://t.me/kovid_zist" target="_blank" rel="noopener" title="تلگرام @kovid_zist">
+        <span class="float-btn__icon" aria-hidden="true">✈</span>
+        <span class="float-btn__text">تلگرام<br><small>@kovid_zist</small></span>
+      </a>
+      <a class="float-btn float-btn--phone" href="tel:+989373595307" title="تماس آرش بارانی">
+        <span class="float-btn__icon" aria-hidden="true">۱</span>
+        <span class="float-btn__text">آرش بارانی<br><small dir="ltr">09373595307</small></span>
+      </a>
+      <a class="float-btn float-btn--phone2" href="tel:+989364244010" title="تماس جواد بارانی">
+        <span class="float-btn__icon" aria-hidden="true">۲</span>
+        <span class="float-btn__text">جواد بارانی<br><small dir="ltr">09364244010</small></span>
+      </a>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/night-sky.js" defer></script>
+  <script src="js/shop.js" defer></script>
+</body>
+</html>

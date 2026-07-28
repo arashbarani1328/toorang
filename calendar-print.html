@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تقویم مراقبتی سالانه انار | باغ تورنگ — نسخه چاپ / PDF</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red: #9b1b30;
+      --deep: #6b0f1a;
+      --leaf: #3d6b4f;
+      --sand: #f5f0e6;
+      --ink: #1f1a17;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Vazirmatn", Tahoma, sans-serif;
+      color: var(--ink);
+      background: #fdfbf7;
+      line-height: 1.6;
+      padding: 1.5rem;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      padding: 1rem 1.25rem;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,.08);
+      border-radius: 12px;
+    }
+    .toolbar h1 {
+      font-size: 1.2rem;
+      color: var(--deep);
+    }
+    .toolbar p { font-size: 0.85rem; color: #666; margin-top: 0.2rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.65rem 1.1rem;
+      border-radius: 999px;
+      border: none;
+      font-family: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+    .btn-print {
+      background: linear-gradient(135deg, var(--red), var(--deep));
+      color: #fff;
+    }
+    .btn-back {
+      background: var(--sand);
+      color: var(--deep);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+    }
+    .meta strong { color: var(--red); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      font-size: 0.82rem;
+      box-shadow: 0 8px 30px rgba(107,15,26,.08);
+    }
+    th, td {
+      border: 1px solid #e8dfd4;
+      padding: 0.55rem 0.45rem;
+      text-align: right;
+      vertical-align: top;
+    }
+    th {
+      background: var(--deep);
+      color: #fff;
+      font-weight: 700;
+    }
+    tr:nth-child(even) td { background: #faf7f2; }
+    .month { font-weight: 800; color: var(--deep); white-space: nowrap; }
+    .note {
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      color: #555;
+      background: #fff8f0;
+      border-right: 4px solid #c4a35a;
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+    }
+    @media print {
+      body { padding: 0; background: #fff; }
+      .toolbar { display: none !important; }
+      table { box-shadow: none; font-size: 9pt; }
+      th, td { padding: 0.35rem 0.3rem; }
+      .note { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+    @page { size: A4 landscape; margin: 10mm; }
+  </style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <div>
+      <h1>تقویم مراقبتی سالانه درخت انار</h1>
+      <p>باغ تورنگ — آرش بارانی و جواد بارانی · دکمه چاپ را بزنید و در پنجره چاپ «Save as PDF» / «Microsoft Print to PDF» را انتخاب کنید</p>
+    </div>
+    <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+      <a class="btn btn-back" href="index.html#calendar">بازگشت به سایت</a>
+      <button type="button" class="btn btn-print" id="printBtn" onclick="window.print()">⬇ چاپ / ذخیره PDF</button>
+    </div>
+  </div>
+
+  <div class="meta">
+    <span>تماس: <strong dir="ltr">09373595307</strong> · <strong dir="ltr">09364244010</strong></span>
+    <span>موقعیت: <strong dir="ltr">36.880246, 54.716844</strong></span>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ماه</th>
+        <th>فصل</th>
+        <th>آبیاری</th>
+        <th>کودها</th>
+        <th>سموم و کنترل</th>
+        <th>هرس و سایر</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="month">فروردین</td>
+        <td>بهار</td>
+        <td>شروع منظم · هر ۱۰–۱۴ روز</td>
+        <td>اوره · کود کامل NPK</td>
+        <td>صابون کشاورزی · پایش شته</td>
+        <td>حذف پاجوش · مالچ</td>
+      </tr>
+      <tr>
+        <td class="month">اردیبهشت</td>
+        <td>بهار</td>
+        <td>هر ۱۰–۱۴ روز</td>
+        <td>NPK · کلات آهن (در صورت زردی)</td>
+        <td>صابون کشاورزی · روغن نیم · پایش کرم گلوگاه</td>
+        <td>هرس سبز سبک · گل‌دهی</td>
+      </tr>
+      <tr>
+        <td class="month">خرداد</td>
+        <td>بهار</td>
+        <td>هر ۷–۱۲ روز</td>
+        <td>سولفات پتاسیم · کود کلسیم</td>
+        <td>روغن نیم · اوج توجه کرم گلوگاه</td>
+        <td>حذف نرک · تنک میوه</td>
+      </tr>
+      <tr>
+        <td class="month">تیر</td>
+        <td>تابستان</td>
+        <td>هر ۷–۱۰ روز · عمیق</td>
+        <td>سولفات پتاسیم · کود کلسیم</td>
+        <td>گوگرد · کنه · سفیدک</td>
+        <td>ثبات رطوبت خاک</td>
+      </tr>
+      <tr>
+        <td class="month">مرداد</td>
+        <td>تابستان</td>
+        <td>هر ۷–۱۰ روز</td>
+        <td>سولفات پتاسیم · کود کلسیم</td>
+        <td>حداقل سم · پایش ترک میوه</td>
+        <td>رنگ‌گیری میوه</td>
+      </tr>
+      <tr>
+        <td class="month">شهریور</td>
+        <td>تابستان</td>
+        <td>منظم تا نزدیک برداشت</td>
+        <td>توقف ازت</td>
+        <td>رعایت کارنس</td>
+        <td>آماده‌باش برداشت</td>
+      </tr>
+      <tr>
+        <td class="month">مهر</td>
+        <td>پاییز</td>
+        <td>کاهش پس از برداشت</td>
+        <td>ورمی‌کمپوست / کود آلی سبک</td>
+        <td>جمع‌آوری میوه آلوده</td>
+        <td>برداشت اصلی</td>
+      </tr>
+      <tr>
+        <td class="month">آبان</td>
+        <td>پاییز</td>
+        <td>هر ۱۴–۲۰ روز</td>
+        <td>—</td>
+        <td>پاکسازی کف باغ</td>
+        <td>پایان برداشت دیررس</td>
+      </tr>
+      <tr>
+        <td class="month">آذر</td>
+        <td>پاییز</td>
+        <td>کاهش / باران‌محور</td>
+        <td>—</td>
+        <td>—</td>
+        <td>ورود به خواب</td>
+      </tr>
+      <tr>
+        <td class="month">دی</td>
+        <td>زمستان</td>
+        <td>حداقلی</td>
+        <td>—</td>
+        <td>—</td>
+        <td>برنامه‌ریزی هرس</td>
+      </tr>
+      <tr>
+        <td class="month">بهمن</td>
+        <td>زمستان</td>
+        <td>در صورت خشکی شدید</td>
+        <td>کود حیوانی پوسیده · ورمی‌کمپوست</td>
+        <td>روغن ولک · قارچ‌کش مسی</td>
+        <td>هرس اصلی</td>
+      </tr>
+      <tr>
+        <td class="month">اسفند</td>
+        <td>زمستان</td>
+        <td>آماده‌سازی بهار</td>
+        <td>تکمیل کود پایه</td>
+        <td>تکمیل سم زمستانه</td>
+        <td>اتمام هرس · آماده‌سازی آبیاری</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="note">
+    <strong>توجه:</strong> این تقویم چارچوب کلی باغ‌های معتدل و نیمه‌خشک است.
+    دز سم و کود را بر اساس برچسب، آزمایش خاک و توصیه گیاه‌پزشک منطقه تنظیم کنید.
+    باغ تورنگ — آرش بارانی و جواد بارانی.
+  </p>
+</body>
+</html>
